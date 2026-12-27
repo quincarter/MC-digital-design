@@ -77,7 +77,7 @@ From player feedback. Page "Schemes on the left or right: press to play". Pictur
 - Anything that aims at a card (attacks, card spotlights, target rings, lesson rings, the setup deal) must read the card's current place, never a fixed side.
 - Checked in the drawing at five sizes with 1, 2, 4 and 6 villains and a very full play area: nothing overlaps or leaves the mat. The villain phase panel was checked with one villain only.
 
-## Drag to attack and thwart (desktop and tablets, drawn 2026-12-27, waiting for the owner to see it)
+## Drag to attack and thwart (desktop and tablets, drawn and agreed 2026-12-27)
 
 From [issue 1341](https://github.com/quincarter/marvel-champions-digital-game/issues/1341). Pictures: [screens/drag](screens/drag/). Try it: `prototypes/play.html?board=Playmat-drag-desktop`
 and `Faceoff-drag-desktop`, also `-tablet` and `-tablet-tall`.
@@ -110,12 +110,12 @@ Rules for the build:
 **Keyboard and controller:** nothing changes. Press Attack or Thwart, move between targets, Select. The same arrow and label follow the focus ring,
 so everyone sees the same information. That arrow is new for those players too.
 
-Proposed, not agreed: a switch in Settings > Controls, "Drag to attack and thwart", on by default.
+There is no setting to turn dragging off for now.
 
 Tests worth having: a drop on each kind of target, a barred target, a drop on nothing, Escape, an exhausted character, a hold, a plain click, a
 sideways swipe in a scrolling row with allies in it (it must scroll and never attack), touch on both tablet sizes, no drag on phones, and the same turn by keyboard and by controller.
 
-## Couch mode (drawn 2026-12-27, waiting for the owner to see it)
+## Couch mode (drawn and agreed 2026-12-27)
 
 The owner: couch mode must stay intact and scale on the new layouts. Pictures: [screens/couch](screens/couch/).
 
@@ -138,7 +138,7 @@ cards shrink again. So it uses the arrangement drawn for phones held sideways, w
 - Playmat: the two mats stand side by side, the villain's left and yours right (or the other way round with schemes on the right). The hero and the villain are full cards, everything else is a picture tile.
 - Face-off: the same two sides, schemes in one low row, tiles in two rows between them.
 - Upgrades and Supports become one tile each when they no longer fit, as on phones. Pressing one opens the sheet. Allies, minions and schemes always stay out.
-- The villain phase uses the short dock along the foot, as on an upright tablet, because a side panel would take a third of the width. The step, the question, every answer and the cards you can use now are in it. Everyone who can defend is ringed on the table.
+- The villain phase uses the short dock along the foot, as on an upright tablet, because a side panel would take a third of the width. This is only for the short table: anywhere taller, desktop keeps the side panel. The step, the question, every answer and the cards you can use now are in it. Everyone who can defend is ringed on the table.
 - It is still a table with a controller or a mouse: hover, button hints, focus rings and the tablet's rules stay. Only the placing is shared with the sideways phone. No tabs.
 
 Rules for the build:
