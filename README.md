@@ -9,7 +9,7 @@ Flight Games and Marvel.
 | Folder                                    | What it is                                                                                   | State                                      |
 | ----------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------ |
 | [table-layouts/](table-layouts/README.md) | The new table layouts, **Playmat** and **Face-off** (December 2026), with all the animations | Being built now                            |
-| [game-screens/](game-screens/README.md)   | The first designs of the whole game (September to October 2026): every screen, campaigns, guided mode, villain phase, statistics | Built. Kept as a reference |
+| [game-screens/](game-screens/README.md)   | The first designs of the whole game (September to October 2026): every screen, campaigns, guided mode, villain phase, statistics | Nearly all built. Kept as a reference |
 
 ## Where to start
 

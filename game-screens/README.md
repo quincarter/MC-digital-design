@@ -1,7 +1,9 @@
 # The first designs of the game's screens
 
-The drawings the game was first built from (September to October 2026). All of it is built. The game has moved on since, so where the two
-differ, follow the game. The new table layouts are in [../table-layouts/](../table-layouts/README.md).
+The drawings the game was first built from (September to October 2026). Nearly all of it is built. The few parts
+that are not, or were left out on purpose, are listed in the game repo's
+[phase4-screen-gaps.md](https://github.com/quincarter/marvel-champions-digital-game/blob/main/docs/phase4-screen-gaps.md). The game has moved on
+since, so where a built screen differs from its drawing, follow the game. The new table layouts are in [../table-layouts/](../table-layouts/README.md).
 
 **Look at the pictures in `screens/` first.** There is one for each screen, and [screens/index.json](screens/index.json) lists them all with
 their labels. The canvases behind them are in `canvases/`.
@@ -45,7 +47,8 @@ Labels in the game's older notes: `L01` to `L08` and `T-P01`, `T-P02` are the ta
 | `statistics/`                        | The statistics screens and the deck coach. Pictures only                                                                                |
 | `capture.cjs`                        | Draws `screens/` again after a canvas changes                                                                                           |
 
-The rulebook PDFs that used to sit in `uploads/campaign-modes/` are not here. The game's repo has the same files in `docs/campaign-modes/`.
+The rulebook PDFs and their text versions that used to sit in `uploads/campaign-modes/` are not here. The game's repo has the same PDFs and
+newer text versions in `docs/campaign-modes/`.
 
 ## Credits
 
