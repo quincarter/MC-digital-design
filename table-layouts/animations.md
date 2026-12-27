@@ -137,7 +137,7 @@ The old table fades out and the Classic table rises 18 px into place as one piec
 Every card on the villain mat slides straight to its mirrored place, all at the same time. The hero mat stays still.
 
 - **Length:** 460 ms
-- **Sounds:** `layout-switch` at 0
+- **Sounds:** `mat-ends-swap` at 0, once for each change
 - **Strips:** [Desktop](animations/schemes-change-side-desktop.webp) · [Phone](animations/schemes-change-side-phone.webp)
 - **Play it:** [Desktop](prototypes/play.html?board=Playmat-side-desktop&manual&do=way:turn&do=side:0) · [Phone](prototypes/play.html?board=Playmat-side-phone&manual&do=way:turn&do=side:0)
 
