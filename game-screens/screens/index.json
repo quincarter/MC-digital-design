@@ -1,0 +1,1254 @@
+{
+  "Board - Long Table": [
+    {
+      "label": "Board - Long Table",
+      "picture": "board-long-table/01-board-long-table.webp"
+    }
+  ],
+  "Board - Phone": [
+    {
+      "label": "Board - Phone",
+      "picture": "board-phone/01-board-phone.webp"
+    }
+  ],
+  "Campaign - Desktop": [
+    {
+      "label": "D-C00b The saga",
+      "picture": "campaign-desktop/01-d-c00b-the-saga.webp"
+    },
+    {
+      "label": "D-C01 Campaign cover",
+      "picture": "campaign-desktop/02-d-c01-campaign-cover.webp"
+    },
+    {
+      "label": "D-C02 Sign the roster",
+      "picture": "campaign-desktop/03-d-c02-sign-the-roster.webp"
+    },
+    {
+      "label": "D-C03 Issue opener",
+      "picture": "campaign-desktop/04-d-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-C04 In-game beat",
+      "picture": "campaign-desktop/05-d-c04-in-game-beat.webp"
+    },
+    {
+      "label": "D-C05 Aftermath tech",
+      "picture": "campaign-desktop/06-d-c05-aftermath-tech.webp"
+    },
+    {
+      "label": "D-C06 Aftermath condition",
+      "picture": "campaign-desktop/07-d-c06-aftermath-condition.webp"
+    },
+    {
+      "label": "D-C07 The run",
+      "picture": "campaign-desktop/08-d-c07-the-run.webp"
+    },
+    {
+      "label": "D-C07b Issue detail",
+      "picture": "campaign-desktop/09-d-c07b-issue-detail.webp"
+    },
+    {
+      "label": "D-C08 Briefing",
+      "picture": "campaign-desktop/10-d-c08-briefing.webp"
+    },
+    {
+      "label": "D-C09 Defeat rewind",
+      "picture": "campaign-desktop/11-d-c09-defeat-rewind.webp"
+    },
+    {
+      "label": "D-C10 Dossier",
+      "picture": "campaign-desktop/12-d-c10-dossier.webp"
+    },
+    {
+      "label": "D-C10b Dossier log",
+      "picture": "campaign-desktop/13-d-c10b-dossier-log.webp"
+    },
+    {
+      "label": "D-C10c Dossier hero",
+      "picture": "campaign-desktop/14-d-c10c-dossier-hero.webp"
+    },
+    {
+      "label": "D-C11 Finale",
+      "picture": "campaign-desktop/15-d-c11-finale.webp"
+    },
+    {
+      "label": "D-16·C01 Cover",
+      "picture": "campaign-desktop/16-d-16-c01-cover.webp"
+    },
+    {
+      "label": "D-16·C03 Issue opener",
+      "picture": "campaign-desktop/17-d-16-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-16·C05 Aftermath market",
+      "picture": "campaign-desktop/18-d-16-c05-aftermath-market.webp"
+    },
+    {
+      "label": "D-16·C09 Dossier bounty",
+      "picture": "campaign-desktop/19-d-16-c09-dossier-bounty.webp"
+    },
+    {
+      "label": "D-16·C12 Deck edit expert",
+      "picture": "campaign-desktop/20-d-16-c12-deck-edit-expert.webp"
+    },
+    {
+      "label": "D-21·C01 Cover",
+      "picture": "campaign-desktop/21-d-21-c01-cover.webp"
+    },
+    {
+      "label": "D-21·C03 Issue opener",
+      "picture": "campaign-desktop/22-d-21-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-21·C09 Dossier pool",
+      "picture": "campaign-desktop/23-d-21-c09-dossier-pool.webp"
+    },
+    {
+      "label": "D-21·C07 Briefing pool",
+      "picture": "campaign-desktop/24-d-21-c07-briefing-pool.webp"
+    },
+    {
+      "label": "D-27·C01 Cover",
+      "picture": "campaign-desktop/25-d-27-c01-cover.webp"
+    },
+    {
+      "label": "D-27·C03 Issue opener",
+      "picture": "campaign-desktop/26-d-27-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-27·C05 Aftermath dealt tech",
+      "picture": "campaign-desktop/27-d-27-c05-aftermath-dealt-tech.webp"
+    },
+    {
+      "label": "D-27·C05b Aftermath aspect advantage",
+      "picture": "campaign-desktop/28-d-27-c05b-aftermath-aspect-advantage.webp"
+    },
+    {
+      "label": "D-27·C09 Dossier reputation",
+      "picture": "campaign-desktop/29-d-27-c09-dossier-reputation.webp"
+    },
+    {
+      "label": "D-27·C07 Briefing reputation",
+      "picture": "campaign-desktop/30-d-27-c07-briefing-reputation.webp"
+    },
+    {
+      "label": "D-32·C01 Cover",
+      "picture": "campaign-desktop/31-d-32-c01-cover.webp"
+    },
+    {
+      "label": "D-32·C03 Issue opener",
+      "picture": "campaign-desktop/32-d-32-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-32·C02 Roster roles",
+      "picture": "campaign-desktop/33-d-32-c02-roster-roles.webp"
+    },
+    {
+      "label": "D-32·C07 Briefing role-building",
+      "picture": "campaign-desktop/34-d-32-c07-briefing-role-building.webp"
+    },
+    {
+      "label": "D-32·C05 Aftermath use it or lose it",
+      "picture": "campaign-desktop/35-d-32-c05-aftermath-use-it-or-lose-it.webp"
+    },
+    {
+      "label": "D-40·C01 Cover",
+      "picture": "campaign-desktop/36-d-40-c01-cover.webp"
+    },
+    {
+      "label": "D-40·C03 Issue opener",
+      "picture": "campaign-desktop/37-d-40-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-40·C07 Briefing side scheme",
+      "picture": "campaign-desktop/38-d-40-c07-briefing-side-scheme.webp"
+    },
+    {
+      "label": "D-40·C09 Dossier earned",
+      "picture": "campaign-desktop/39-d-40-c09-dossier-earned.webp"
+    },
+    {
+      "label": "D-40·C08 Defeat rewind same choice",
+      "picture": "campaign-desktop/40-d-40-c08-defeat-rewind-same-choice.webp"
+    },
+    {
+      "label": "D-45·C01 Cover",
+      "picture": "campaign-desktop/41-d-45-c01-cover.webp"
+    },
+    {
+      "label": "D-45·C03 Issue opener",
+      "picture": "campaign-desktop/42-d-45-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-45·C05 Aftermath mission report",
+      "picture": "campaign-desktop/43-d-45-c05-aftermath-mission-report.webp"
+    },
+    {
+      "label": "D-45·C09 Dossier strike lists",
+      "picture": "campaign-desktop/44-d-45-c09-dossier-strike-lists.webp"
+    },
+    {
+      "label": "D-45·C10 Finale lost",
+      "picture": "campaign-desktop/45-d-45-c10-finale-lost.webp"
+    },
+    {
+      "label": "D-50·C01 Cover",
+      "picture": "campaign-desktop/46-d-50-c01-cover.webp"
+    },
+    {
+      "label": "D-50·C03 Issue opener",
+      "picture": "campaign-desktop/47-d-50-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-50·C09 Dossier deduction",
+      "picture": "campaign-desktop/48-d-50-c09-dossier-deduction.webp"
+    },
+    {
+      "label": "D-50·C09b Dossier board",
+      "picture": "campaign-desktop/49-d-50-c09b-dossier-board.webp"
+    },
+    {
+      "label": "D-50·C07 Briefing windows",
+      "picture": "campaign-desktop/50-d-50-c07-briefing-windows.webp"
+    },
+    {
+      "label": "D-50·C08 Defeat real cost",
+      "picture": "campaign-desktop/51-d-50-c08-defeat-real-cost.webp"
+    },
+    {
+      "label": "D-60·C01 Cover",
+      "picture": "campaign-desktop/52-d-60-c01-cover.webp"
+    },
+    {
+      "label": "D-60·C03 Issue opener",
+      "picture": "campaign-desktop/53-d-60-c03-issue-opener.webp"
+    },
+    {
+      "label": "D-60·C06 The city choice",
+      "picture": "campaign-desktop/54-d-60-c06-the-city-choice.webp"
+    },
+    {
+      "label": "D-60·C07 Briefing composed",
+      "picture": "campaign-desktop/55-d-60-c07-briefing-composed.webp"
+    },
+    {
+      "label": "D-60·C08 Defeat city moves",
+      "picture": "campaign-desktop/56-d-60-c08-defeat-city-moves.webp"
+    }
+  ],
+  "Campaign - Phone": [
+    {
+      "label": "C00b The saga",
+      "picture": "campaign-phone/01-c00b-the-saga.webp"
+    },
+    {
+      "label": "C01 Campaign cover",
+      "picture": "campaign-phone/02-c01-campaign-cover.webp"
+    },
+    {
+      "label": "C02 Sign the roster",
+      "picture": "campaign-phone/03-c02-sign-the-roster.webp"
+    },
+    {
+      "label": "C03 Issue opener",
+      "picture": "campaign-phone/04-c03-issue-opener.webp"
+    },
+    {
+      "label": "C04 In-game beat",
+      "picture": "campaign-phone/05-c04-in-game-beat.webp"
+    },
+    {
+      "label": "C05 Aftermath reward",
+      "picture": "campaign-phone/06-c05-aftermath-reward.webp"
+    },
+    {
+      "label": "C05b Aftermath condition",
+      "picture": "campaign-phone/07-c05b-aftermath-condition.webp"
+    },
+    {
+      "label": "C06 The run",
+      "picture": "campaign-phone/08-c06-the-run.webp"
+    },
+    {
+      "label": "C06b Issue detail",
+      "picture": "campaign-phone/09-c06b-issue-detail.webp"
+    },
+    {
+      "label": "C07 Briefing",
+      "picture": "campaign-phone/10-c07-briefing.webp"
+    },
+    {
+      "label": "C08 Defeat rewind",
+      "picture": "campaign-phone/11-c08-defeat-rewind.webp"
+    },
+    {
+      "label": "C09 Dossier",
+      "picture": "campaign-phone/12-c09-dossier.webp"
+    },
+    {
+      "label": "C09b Dossier log",
+      "picture": "campaign-phone/13-c09b-dossier-log.webp"
+    },
+    {
+      "label": "C09c Dossier hero",
+      "picture": "campaign-phone/14-c09c-dossier-hero.webp"
+    },
+    {
+      "label": "C10 Finale",
+      "picture": "campaign-phone/15-c10-finale.webp"
+    },
+    {
+      "label": "16·C01 Cover",
+      "picture": "campaign-phone/16-16-c01-cover.webp"
+    },
+    {
+      "label": "16·C03 Issue opener",
+      "picture": "campaign-phone/17-16-c03-issue-opener.webp"
+    },
+    {
+      "label": "16·C05 Aftermath market",
+      "picture": "campaign-phone/18-16-c05-aftermath-market.webp"
+    },
+    {
+      "label": "16·C09 Dossier bounty",
+      "picture": "campaign-phone/19-16-c09-dossier-bounty.webp"
+    },
+    {
+      "label": "16·C12 Deck edit expert",
+      "picture": "campaign-phone/20-16-c12-deck-edit-expert.webp"
+    },
+    {
+      "label": "21·C01 Cover",
+      "picture": "campaign-phone/21-21-c01-cover.webp"
+    },
+    {
+      "label": "21·C03 Issue opener",
+      "picture": "campaign-phone/22-21-c03-issue-opener.webp"
+    },
+    {
+      "label": "21·C09 Dossier pool",
+      "picture": "campaign-phone/23-21-c09-dossier-pool.webp"
+    },
+    {
+      "label": "21·C07 Briefing pool",
+      "picture": "campaign-phone/24-21-c07-briefing-pool.webp"
+    },
+    {
+      "label": "21·C10 Dossier empty pool",
+      "picture": "campaign-phone/25-21-c10-dossier-empty-pool.webp"
+    },
+    {
+      "label": "21·C11 Briefing finale pool",
+      "picture": "campaign-phone/26-21-c11-briefing-finale-pool.webp"
+    },
+    {
+      "label": "27·C01 Cover",
+      "picture": "campaign-phone/27-27-c01-cover.webp"
+    },
+    {
+      "label": "27·C03 Issue opener",
+      "picture": "campaign-phone/28-27-c03-issue-opener.webp"
+    },
+    {
+      "label": "27·C05 Aftermath dealt tech",
+      "picture": "campaign-phone/29-27-c05-aftermath-dealt-tech.webp"
+    },
+    {
+      "label": "27·C05b Aftermath aspect advantage",
+      "picture": "campaign-phone/30-27-c05b-aftermath-aspect-advantage.webp"
+    },
+    {
+      "label": "27·C09 Dossier reputation",
+      "picture": "campaign-phone/31-27-c09-dossier-reputation.webp"
+    },
+    {
+      "label": "27·C07 Briefing reputation",
+      "picture": "campaign-phone/32-27-c07-briefing-reputation.webp"
+    },
+    {
+      "label": "32·C01 Cover",
+      "picture": "campaign-phone/33-32-c01-cover.webp"
+    },
+    {
+      "label": "32·C03 Issue opener",
+      "picture": "campaign-phone/34-32-c03-issue-opener.webp"
+    },
+    {
+      "label": "32·C02 Roster roles",
+      "picture": "campaign-phone/35-32-c02-roster-roles.webp"
+    },
+    {
+      "label": "32·C07 Briefing role-building",
+      "picture": "campaign-phone/36-32-c07-briefing-role-building.webp"
+    },
+    {
+      "label": "32·C05 Aftermath use it or lose it",
+      "picture": "campaign-phone/37-32-c05-aftermath-use-it-or-lose-it.webp"
+    },
+    {
+      "label": "40·C01 Cover",
+      "picture": "campaign-phone/38-40-c01-cover.webp"
+    },
+    {
+      "label": "40·C03 Issue opener",
+      "picture": "campaign-phone/39-40-c03-issue-opener.webp"
+    },
+    {
+      "label": "40·C07 Briefing side scheme",
+      "picture": "campaign-phone/40-40-c07-briefing-side-scheme.webp"
+    },
+    {
+      "label": "40·C09 Dossier earned",
+      "picture": "campaign-phone/41-40-c09-dossier-earned.webp"
+    },
+    {
+      "label": "40·C08 Defeat rewind same choice",
+      "picture": "campaign-phone/42-40-c08-defeat-rewind-same-choice.webp"
+    },
+    {
+      "label": "45·C01 Cover",
+      "picture": "campaign-phone/43-45-c01-cover.webp"
+    },
+    {
+      "label": "45·C03 Issue opener",
+      "picture": "campaign-phone/44-45-c03-issue-opener.webp"
+    },
+    {
+      "label": "45·C05 Aftermath mission report",
+      "picture": "campaign-phone/45-45-c05-aftermath-mission-report.webp"
+    },
+    {
+      "label": "45·C09 Dossier strike lists",
+      "picture": "campaign-phone/46-45-c09-dossier-strike-lists.webp"
+    },
+    {
+      "label": "45·C10 Finale lost",
+      "picture": "campaign-phone/47-45-c10-finale-lost.webp"
+    },
+    {
+      "label": "50·C01 Cover",
+      "picture": "campaign-phone/48-50-c01-cover.webp"
+    },
+    {
+      "label": "50·C03 Issue opener",
+      "picture": "campaign-phone/49-50-c03-issue-opener.webp"
+    },
+    {
+      "label": "50·C09 Dossier deduction",
+      "picture": "campaign-phone/50-50-c09-dossier-deduction.webp"
+    },
+    {
+      "label": "50·C09b Dossier board",
+      "picture": "campaign-phone/51-50-c09b-dossier-board.webp"
+    },
+    {
+      "label": "50·C07 Briefing windows",
+      "picture": "campaign-phone/52-50-c07-briefing-windows.webp"
+    },
+    {
+      "label": "50·C08 Defeat real cost",
+      "picture": "campaign-phone/53-50-c08-defeat-real-cost.webp"
+    },
+    {
+      "label": "60·C01 Cover",
+      "picture": "campaign-phone/54-60-c01-cover.webp"
+    },
+    {
+      "label": "60·C03 Issue opener",
+      "picture": "campaign-phone/55-60-c03-issue-opener.webp"
+    },
+    {
+      "label": "60·C06 The city choice",
+      "picture": "campaign-phone/56-60-c06-the-city-choice.webp"
+    },
+    {
+      "label": "60·C07 Briefing composed",
+      "picture": "campaign-phone/57-60-c07-briefing-composed.webp"
+    },
+    {
+      "label": "60·C08 Defeat city moves",
+      "picture": "campaign-phone/58-60-c08-defeat-city-moves.webp"
+    }
+  ],
+  "Campaign - Tablet": [
+    {
+      "label": "T-C00b The saga",
+      "picture": "campaign-tablet/01-t-c00b-the-saga.webp"
+    },
+    {
+      "label": "T-C01 Campaign cover",
+      "picture": "campaign-tablet/02-t-c01-campaign-cover.webp"
+    },
+    {
+      "label": "T-C02 Sign the roster",
+      "picture": "campaign-tablet/03-t-c02-sign-the-roster.webp"
+    },
+    {
+      "label": "T-C03 Issue opener",
+      "picture": "campaign-tablet/04-t-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-C04 In-game beat",
+      "picture": "campaign-tablet/05-t-c04-in-game-beat.webp"
+    },
+    {
+      "label": "T-C05 Aftermath tech",
+      "picture": "campaign-tablet/06-t-c05-aftermath-tech.webp"
+    },
+    {
+      "label": "T-C06 Aftermath condition",
+      "picture": "campaign-tablet/07-t-c06-aftermath-condition.webp"
+    },
+    {
+      "label": "T-C07 The run",
+      "picture": "campaign-tablet/08-t-c07-the-run.webp"
+    },
+    {
+      "label": "T-C07b Issue detail",
+      "picture": "campaign-tablet/09-t-c07b-issue-detail.webp"
+    },
+    {
+      "label": "T-C08 Briefing",
+      "picture": "campaign-tablet/10-t-c08-briefing.webp"
+    },
+    {
+      "label": "T-C09 Defeat rewind",
+      "picture": "campaign-tablet/11-t-c09-defeat-rewind.webp"
+    },
+    {
+      "label": "T-C10 Dossier",
+      "picture": "campaign-tablet/12-t-c10-dossier.webp"
+    },
+    {
+      "label": "T-C10b Dossier log",
+      "picture": "campaign-tablet/13-t-c10b-dossier-log.webp"
+    },
+    {
+      "label": "T-C10c Dossier hero",
+      "picture": "campaign-tablet/14-t-c10c-dossier-hero.webp"
+    },
+    {
+      "label": "T-C11 Finale",
+      "picture": "campaign-tablet/15-t-c11-finale.webp"
+    },
+    {
+      "label": "T-16·C01 Cover",
+      "picture": "campaign-tablet/16-t-16-c01-cover.webp"
+    },
+    {
+      "label": "T-16·C03 Issue opener",
+      "picture": "campaign-tablet/17-t-16-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-16·C05 Aftermath market",
+      "picture": "campaign-tablet/18-t-16-c05-aftermath-market.webp"
+    },
+    {
+      "label": "T-16·C09 Dossier bounty",
+      "picture": "campaign-tablet/19-t-16-c09-dossier-bounty.webp"
+    },
+    {
+      "label": "T-16·C12 Deck edit expert",
+      "picture": "campaign-tablet/20-t-16-c12-deck-edit-expert.webp"
+    },
+    {
+      "label": "T-21·C01 Cover",
+      "picture": "campaign-tablet/21-t-21-c01-cover.webp"
+    },
+    {
+      "label": "T-21·C03 Issue opener",
+      "picture": "campaign-tablet/22-t-21-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-21·C09 Dossier pool",
+      "picture": "campaign-tablet/23-t-21-c09-dossier-pool.webp"
+    },
+    {
+      "label": "T-21·C07 Briefing pool",
+      "picture": "campaign-tablet/24-t-21-c07-briefing-pool.webp"
+    },
+    {
+      "label": "T-21·C10 Dossier empty pool",
+      "picture": "campaign-tablet/25-t-21-c10-dossier-empty-pool.webp"
+    },
+    {
+      "label": "T-21·C11 Briefing finale pool",
+      "picture": "campaign-tablet/26-t-21-c11-briefing-finale-pool.webp"
+    },
+    {
+      "label": "T-27·C01 Cover",
+      "picture": "campaign-tablet/27-t-27-c01-cover.webp"
+    },
+    {
+      "label": "T-27·C03 Issue opener",
+      "picture": "campaign-tablet/28-t-27-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-27·C05 Aftermath dealt tech",
+      "picture": "campaign-tablet/29-t-27-c05-aftermath-dealt-tech.webp"
+    },
+    {
+      "label": "T-27·C05b Aftermath aspect advantage",
+      "picture": "campaign-tablet/30-t-27-c05b-aftermath-aspect-advantage.webp"
+    },
+    {
+      "label": "T-27·C09 Dossier reputation",
+      "picture": "campaign-tablet/31-t-27-c09-dossier-reputation.webp"
+    },
+    {
+      "label": "T-27·C07 Briefing reputation",
+      "picture": "campaign-tablet/32-t-27-c07-briefing-reputation.webp"
+    },
+    {
+      "label": "T-32·C01 Cover",
+      "picture": "campaign-tablet/33-t-32-c01-cover.webp"
+    },
+    {
+      "label": "T-32·C03 Issue opener",
+      "picture": "campaign-tablet/34-t-32-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-32·C02 Roster roles",
+      "picture": "campaign-tablet/35-t-32-c02-roster-roles.webp"
+    },
+    {
+      "label": "T-32·C07 Briefing role-building",
+      "picture": "campaign-tablet/36-t-32-c07-briefing-role-building.webp"
+    },
+    {
+      "label": "T-32·C05 Aftermath use it or lose it",
+      "picture": "campaign-tablet/37-t-32-c05-aftermath-use-it-or-lose-it.webp"
+    },
+    {
+      "label": "T-40·C01 Cover",
+      "picture": "campaign-tablet/38-t-40-c01-cover.webp"
+    },
+    {
+      "label": "T-40·C03 Issue opener",
+      "picture": "campaign-tablet/39-t-40-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-40·C07 Briefing side scheme",
+      "picture": "campaign-tablet/40-t-40-c07-briefing-side-scheme.webp"
+    },
+    {
+      "label": "T-40·C09 Dossier earned",
+      "picture": "campaign-tablet/41-t-40-c09-dossier-earned.webp"
+    },
+    {
+      "label": "T-40·C08 Defeat rewind same choice",
+      "picture": "campaign-tablet/42-t-40-c08-defeat-rewind-same-choice.webp"
+    },
+    {
+      "label": "T-45·C01 Cover",
+      "picture": "campaign-tablet/43-t-45-c01-cover.webp"
+    },
+    {
+      "label": "T-45·C03 Issue opener",
+      "picture": "campaign-tablet/44-t-45-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-45·C05 Aftermath mission report",
+      "picture": "campaign-tablet/45-t-45-c05-aftermath-mission-report.webp"
+    },
+    {
+      "label": "T-45·C09 Dossier strike lists",
+      "picture": "campaign-tablet/46-t-45-c09-dossier-strike-lists.webp"
+    },
+    {
+      "label": "T-45·C10 Finale lost",
+      "picture": "campaign-tablet/47-t-45-c10-finale-lost.webp"
+    },
+    {
+      "label": "T-50·C01 Cover",
+      "picture": "campaign-tablet/48-t-50-c01-cover.webp"
+    },
+    {
+      "label": "T-50·C03 Issue opener",
+      "picture": "campaign-tablet/49-t-50-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-50·C09 Dossier deduction",
+      "picture": "campaign-tablet/50-t-50-c09-dossier-deduction.webp"
+    },
+    {
+      "label": "T-50·C09b Dossier board",
+      "picture": "campaign-tablet/51-t-50-c09b-dossier-board.webp"
+    },
+    {
+      "label": "T-50·C07 Briefing windows",
+      "picture": "campaign-tablet/52-t-50-c07-briefing-windows.webp"
+    },
+    {
+      "label": "T-50·C08 Defeat real cost",
+      "picture": "campaign-tablet/53-t-50-c08-defeat-real-cost.webp"
+    },
+    {
+      "label": "T-60·C01 Cover",
+      "picture": "campaign-tablet/54-t-60-c01-cover.webp"
+    },
+    {
+      "label": "T-60·C03 Issue opener",
+      "picture": "campaign-tablet/55-t-60-c03-issue-opener.webp"
+    },
+    {
+      "label": "T-60·C06 The city choice",
+      "picture": "campaign-tablet/56-t-60-c06-the-city-choice.webp"
+    },
+    {
+      "label": "T-60·C07 Briefing composed",
+      "picture": "campaign-tablet/57-t-60-c07-briefing-composed.webp"
+    },
+    {
+      "label": "T-60·C08 Defeat city moves",
+      "picture": "campaign-tablet/58-t-60-c08-defeat-city-moves.webp"
+    }
+  ],
+  "Components": [
+    {
+      "label": "Components",
+      "picture": "components/01-components.webp"
+    }
+  ],
+  "GMW Comic Reader": [
+    {
+      "label": "16·R1 Comic phone",
+      "picture": "gmw-comic-reader/01-16-r1-comic-phone.webp"
+    },
+    {
+      "label": "16·R2 Comic tablet",
+      "picture": "gmw-comic-reader/02-16-r2-comic-tablet.webp"
+    },
+    {
+      "label": "16·R3 Comic desktop",
+      "picture": "gmw-comic-reader/03-16-r3-comic-desktop.webp"
+    },
+    {
+      "label": "16·F The run",
+      "picture": "gmw-comic-reader/04-16-f-the-run.webp"
+    },
+    {
+      "label": "16·F Issue opener comic",
+      "picture": "gmw-comic-reader/05-16-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "16·F In-game beat",
+      "picture": "gmw-comic-reader/06-16-f-in-game-beat.webp"
+    },
+    {
+      "label": "16·F Defeat rewind",
+      "picture": "gmw-comic-reader/07-16-f-defeat-rewind.webp"
+    },
+    {
+      "label": "16·F Aftermath page",
+      "picture": "gmw-comic-reader/08-16-f-aftermath-page.webp"
+    },
+    {
+      "label": "16·F Finale spread",
+      "picture": "gmw-comic-reader/09-16-f-finale-spread.webp"
+    },
+    {
+      "label": "T-16·F The run",
+      "picture": "gmw-comic-reader/10-t-16-f-the-run.webp"
+    },
+    {
+      "label": "T-16·F Issue opener comic",
+      "picture": "gmw-comic-reader/11-t-16-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "T-16·F In-game beat",
+      "picture": "gmw-comic-reader/12-t-16-f-in-game-beat.webp"
+    },
+    {
+      "label": "T-16·F Defeat rewind",
+      "picture": "gmw-comic-reader/13-t-16-f-defeat-rewind.webp"
+    },
+    {
+      "label": "T-16·F Aftermath page",
+      "picture": "gmw-comic-reader/14-t-16-f-aftermath-page.webp"
+    },
+    {
+      "label": "T-16·F Finale spread",
+      "picture": "gmw-comic-reader/15-t-16-f-finale-spread.webp"
+    },
+    {
+      "label": "D-16·F The run",
+      "picture": "gmw-comic-reader/16-d-16-f-the-run.webp"
+    },
+    {
+      "label": "D-16·F Issue opener comic",
+      "picture": "gmw-comic-reader/17-d-16-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "D-16·F In-game beat",
+      "picture": "gmw-comic-reader/18-d-16-f-in-game-beat.webp"
+    },
+    {
+      "label": "D-16·F Defeat rewind",
+      "picture": "gmw-comic-reader/19-d-16-f-defeat-rewind.webp"
+    },
+    {
+      "label": "D-16·F Aftermath page",
+      "picture": "gmw-comic-reader/20-d-16-f-aftermath-page.webp"
+    },
+    {
+      "label": "D-16·F Finale spread",
+      "picture": "gmw-comic-reader/21-d-16-f-finale-spread.webp"
+    }
+  ],
+  "Guided - Desktop v2": [
+    {
+      "label": "G03 Desktop guard",
+      "picture": "guided-desktop-v2/01-g03-desktop-guard.webp"
+    },
+    {
+      "label": "G04 Desktop paying",
+      "picture": "guided-desktop-v2/02-g04-desktop-paying.webp"
+    }
+  ],
+  "Guided - Desktop": [
+    {
+      "label": "G-D01 Threat lesson",
+      "picture": "guided-desktop/01-g-d01-threat-lesson.webp"
+    },
+    {
+      "label": "G-D02 Villain phase",
+      "picture": "guided-desktop/02-g-d02-villain-phase.webp"
+    },
+    {
+      "label": "G-D03 Debrief",
+      "picture": "guided-desktop/03-g-d03-debrief.webp"
+    }
+  ],
+  "Guided - Phone v2": [
+    {
+      "label": "G01 Title first launch",
+      "picture": "guided-phone-v2/01-g01-title-first-launch.webp"
+    },
+    {
+      "label": "G02 Guided threat",
+      "picture": "guided-phone-v2/02-g02-guided-threat.webp"
+    },
+    {
+      "label": "G03 Guided guard",
+      "picture": "guided-phone-v2/03-g03-guided-guard.webp"
+    },
+    {
+      "label": "G04 Guided paying",
+      "picture": "guided-phone-v2/04-g04-guided-paying.webp"
+    },
+    {
+      "label": "G05 Guided defend",
+      "picture": "guided-phone-v2/05-g05-guided-defend.webp"
+    },
+    {
+      "label": "G06 Safety net",
+      "picture": "guided-phone-v2/06-g06-safety-net.webp"
+    }
+  ],
+  "Guided - Phone": [
+    {
+      "label": "G-P01 Choose guidance",
+      "picture": "guided-phone/01-g-p01-choose-guidance.webp"
+    },
+    {
+      "label": "G-P02 How to win",
+      "picture": "guided-phone/02-g-p02-how-to-win.webp"
+    },
+    {
+      "label": "G-P03 Spotlight threat",
+      "picture": "guided-phone/03-g-p03-spotlight-threat.webp"
+    },
+    {
+      "label": "G-P04 Paying for cards",
+      "picture": "guided-phone/04-g-p04-paying-for-cards.webp"
+    },
+    {
+      "label": "G-P05 Villain phase",
+      "picture": "guided-phone/05-g-p05-villain-phase.webp"
+    },
+    {
+      "label": "G-P06 Safety net",
+      "picture": "guided-phone/06-g-p06-safety-net.webp"
+    },
+    {
+      "label": "G-P07 Debrief",
+      "picture": "guided-phone/07-g-p07-debrief.webp"
+    }
+  ],
+  "Guided - Tablet v2": [
+    {
+      "label": "G03 Tablet guard",
+      "picture": "guided-tablet-v2/01-g03-tablet-guard.webp"
+    },
+    {
+      "label": "G05 Tablet interrupt",
+      "picture": "guided-tablet-v2/02-g05-tablet-interrupt.webp"
+    },
+    {
+      "label": "G06 Tablet safety net",
+      "picture": "guided-tablet-v2/03-g06-tablet-safety-net.webp"
+    }
+  ],
+  "Guided - Tablet": [
+    {
+      "label": "G-T01 Choose guidance",
+      "picture": "guided-tablet/01-g-t01-choose-guidance.webp"
+    },
+    {
+      "label": "G-T02 Paying for cards",
+      "picture": "guided-tablet/02-g-t02-paying-for-cards.webp"
+    },
+    {
+      "label": "G-T03 Safety net",
+      "picture": "guided-tablet/03-g-t03-safety-net.webp"
+    }
+  ],
+  "MTS Comic Reader": [
+    {
+      "label": "21·R1 Comic phone",
+      "picture": "mts-comic-reader/01-21-r1-comic-phone.webp"
+    },
+    {
+      "label": "21·R2 Comic tablet",
+      "picture": "mts-comic-reader/02-21-r2-comic-tablet.webp"
+    },
+    {
+      "label": "21·R3 Comic desktop",
+      "picture": "mts-comic-reader/03-21-r3-comic-desktop.webp"
+    },
+    {
+      "label": "21·F The run",
+      "picture": "mts-comic-reader/04-21-f-the-run.webp"
+    },
+    {
+      "label": "21·F Issue opener comic",
+      "picture": "mts-comic-reader/05-21-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "21·F In-game beat",
+      "picture": "mts-comic-reader/06-21-f-in-game-beat.webp"
+    },
+    {
+      "label": "21·F Defeat rewind",
+      "picture": "mts-comic-reader/07-21-f-defeat-rewind.webp"
+    },
+    {
+      "label": "21·F Aftermath page",
+      "picture": "mts-comic-reader/08-21-f-aftermath-page.webp"
+    },
+    {
+      "label": "21·F Finale spread",
+      "picture": "mts-comic-reader/09-21-f-finale-spread.webp"
+    },
+    {
+      "label": "T-21·F The run",
+      "picture": "mts-comic-reader/10-t-21-f-the-run.webp"
+    },
+    {
+      "label": "T-21·F Issue opener comic",
+      "picture": "mts-comic-reader/11-t-21-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "T-21·F In-game beat",
+      "picture": "mts-comic-reader/12-t-21-f-in-game-beat.webp"
+    },
+    {
+      "label": "T-21·F Defeat rewind",
+      "picture": "mts-comic-reader/13-t-21-f-defeat-rewind.webp"
+    },
+    {
+      "label": "T-21·F Aftermath page",
+      "picture": "mts-comic-reader/14-t-21-f-aftermath-page.webp"
+    },
+    {
+      "label": "T-21·F Finale spread",
+      "picture": "mts-comic-reader/15-t-21-f-finale-spread.webp"
+    },
+    {
+      "label": "D-21·F The run",
+      "picture": "mts-comic-reader/16-d-21-f-the-run.webp"
+    },
+    {
+      "label": "D-21·F Issue opener comic",
+      "picture": "mts-comic-reader/17-d-21-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "D-21·F In-game beat",
+      "picture": "mts-comic-reader/18-d-21-f-in-game-beat.webp"
+    },
+    {
+      "label": "D-21·F Defeat rewind",
+      "picture": "mts-comic-reader/19-d-21-f-defeat-rewind.webp"
+    },
+    {
+      "label": "D-21·F Aftermath page",
+      "picture": "mts-comic-reader/20-d-21-f-aftermath-page.webp"
+    },
+    {
+      "label": "D-21·F Finale spread",
+      "picture": "mts-comic-reader/21-d-21-f-finale-spread.webp"
+    }
+  ],
+  "SM Comic Reader": [
+    {
+      "label": "27·R1 Comic phone",
+      "picture": "sm-comic-reader/01-27-r1-comic-phone.webp"
+    },
+    {
+      "label": "27·R2 Comic tablet",
+      "picture": "sm-comic-reader/02-27-r2-comic-tablet.webp"
+    },
+    {
+      "label": "27·R3 Comic desktop",
+      "picture": "sm-comic-reader/03-27-r3-comic-desktop.webp"
+    },
+    {
+      "label": "27·F The run",
+      "picture": "sm-comic-reader/04-27-f-the-run.webp"
+    },
+    {
+      "label": "27·F Issue opener comic",
+      "picture": "sm-comic-reader/05-27-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "27·F In-game beat",
+      "picture": "sm-comic-reader/06-27-f-in-game-beat.webp"
+    },
+    {
+      "label": "27·F Defeat rewind",
+      "picture": "sm-comic-reader/07-27-f-defeat-rewind.webp"
+    },
+    {
+      "label": "27·F Aftermath page",
+      "picture": "sm-comic-reader/08-27-f-aftermath-page.webp"
+    },
+    {
+      "label": "27·F Finale spread",
+      "picture": "sm-comic-reader/09-27-f-finale-spread.webp"
+    },
+    {
+      "label": "T-27·F The run",
+      "picture": "sm-comic-reader/10-t-27-f-the-run.webp"
+    },
+    {
+      "label": "T-27·F Issue opener comic",
+      "picture": "sm-comic-reader/11-t-27-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "T-27·F In-game beat",
+      "picture": "sm-comic-reader/12-t-27-f-in-game-beat.webp"
+    },
+    {
+      "label": "T-27·F Defeat rewind",
+      "picture": "sm-comic-reader/13-t-27-f-defeat-rewind.webp"
+    },
+    {
+      "label": "T-27·F Aftermath page",
+      "picture": "sm-comic-reader/14-t-27-f-aftermath-page.webp"
+    },
+    {
+      "label": "T-27·F Finale spread",
+      "picture": "sm-comic-reader/15-t-27-f-finale-spread.webp"
+    },
+    {
+      "label": "D-27·F The run",
+      "picture": "sm-comic-reader/16-d-27-f-the-run.webp"
+    },
+    {
+      "label": "D-27·F Issue opener comic",
+      "picture": "sm-comic-reader/17-d-27-f-issue-opener-comic.webp"
+    },
+    {
+      "label": "D-27·F In-game beat",
+      "picture": "sm-comic-reader/18-d-27-f-in-game-beat.webp"
+    },
+    {
+      "label": "D-27·F Defeat rewind",
+      "picture": "sm-comic-reader/19-d-27-f-defeat-rewind.webp"
+    },
+    {
+      "label": "D-27·F Aftermath page",
+      "picture": "sm-comic-reader/20-d-27-f-aftermath-page.webp"
+    },
+    {
+      "label": "D-27·F Finale spread",
+      "picture": "sm-comic-reader/21-d-27-f-finale-spread.webp"
+    }
+  ],
+  "Screens - Desktop": [
+    {
+      "label": "D01",
+      "picture": "screens-desktop/01-d01.webp"
+    },
+    {
+      "label": "D02",
+      "picture": "screens-desktop/02-d02.webp"
+    },
+    {
+      "label": "D03",
+      "picture": "screens-desktop/03-d03.webp"
+    },
+    {
+      "label": "D04",
+      "picture": "screens-desktop/04-d04.webp"
+    },
+    {
+      "label": "D05",
+      "picture": "screens-desktop/05-d05.webp"
+    },
+    {
+      "label": "D06",
+      "picture": "screens-desktop/06-d06.webp"
+    },
+    {
+      "label": "D08",
+      "picture": "screens-desktop/07-d08.webp"
+    },
+    {
+      "label": "08B Inspect per-player cost",
+      "picture": "screens-desktop/08-08b-inspect-per-player-cost.webp"
+    },
+    {
+      "label": "D09",
+      "picture": "screens-desktop/09-d09.webp"
+    },
+    {
+      "label": "D10",
+      "picture": "screens-desktop/10-d10.webp"
+    },
+    {
+      "label": "D11",
+      "picture": "screens-desktop/11-d11.webp"
+    },
+    {
+      "label": "D12",
+      "picture": "screens-desktop/12-d12.webp"
+    },
+    {
+      "label": "D13",
+      "picture": "screens-desktop/13-d13.webp"
+    },
+    {
+      "label": "D14",
+      "picture": "screens-desktop/14-d14.webp"
+    },
+    {
+      "label": "14 Collection",
+      "picture": "screens-desktop/15-14-collection.webp"
+    }
+  ],
+  "Screens - Phone": [
+    {
+      "label": "P01 Title",
+      "picture": "screens-phone/01-p01-title.webp"
+    },
+    {
+      "label": "P02 Scenario",
+      "picture": "screens-phone/02-p02-scenario.webp"
+    },
+    {
+      "label": "P03 Hero select",
+      "picture": "screens-phone/03-p03-hero-select.webp"
+    },
+    {
+      "label": "P04 Deck check",
+      "picture": "screens-phone/04-p04-deck-check.webp"
+    },
+    {
+      "label": "P05 Threat tab",
+      "picture": "screens-phone/05-p05-threat-tab.webp"
+    },
+    {
+      "label": "P06 Enemies tab",
+      "picture": "screens-phone/06-p06-enemies-tab.webp"
+    },
+    {
+      "label": "P07 Hand payment",
+      "picture": "screens-phone/07-p07-hand-payment.webp"
+    },
+    {
+      "label": "P08 Team tab",
+      "picture": "screens-phone/08-p08-team-tab.webp"
+    },
+    {
+      "label": "P09 Villain phase",
+      "picture": "screens-phone/09-p09-villain-phase.webp"
+    },
+    {
+      "label": "P10 Log tab",
+      "picture": "screens-phone/10-p10-log-tab.webp"
+    },
+    {
+      "label": "P11 Defeat",
+      "picture": "screens-phone/11-p11-defeat.webp"
+    },
+    {
+      "label": "P12 Table setup",
+      "picture": "screens-phone/12-p12-table-setup.webp"
+    },
+    {
+      "label": "P13 Setup mulligan",
+      "picture": "screens-phone/13-p13-setup-mulligan.webp"
+    },
+    {
+      "label": "P14 Inspect card",
+      "picture": "screens-phone/14-p14-inspect-card.webp"
+    },
+    {
+      "label": "P14B Inspect per-player cost",
+      "picture": "screens-phone/15-p14b-inspect-per-player-cost.webp"
+    },
+    {
+      "label": "P15 Defend prompt",
+      "picture": "screens-phone/16-p15-defend-prompt.webp"
+    },
+    {
+      "label": "P16 Pause",
+      "picture": "screens-phone/17-p16-pause.webp"
+    },
+    {
+      "label": "P17 Victory",
+      "picture": "screens-phone/18-p17-victory.webp"
+    }
+  ],
+  "Screens - Tablet": [
+    {
+      "label": "T01 Landscape table",
+      "picture": "screens-tablet/01-t01-landscape-table.webp"
+    },
+    {
+      "label": "T02 Landscape villain phase",
+      "picture": "screens-tablet/02-t02-landscape-villain-phase.webp"
+    },
+    {
+      "label": "T03 Portrait table",
+      "picture": "screens-tablet/03-t03-portrait-table.webp"
+    },
+    {
+      "label": "T04 Portrait hero select",
+      "picture": "screens-tablet/04-t04-portrait-hero-select.webp"
+    },
+    {
+      "label": "T05 Setup mulligan",
+      "picture": "screens-tablet/05-t05-setup-mulligan.webp"
+    },
+    {
+      "label": "T06 Inspect and target",
+      "picture": "screens-tablet/06-t06-inspect-and-target.webp"
+    },
+    {
+      "label": "T06B Inspect per-player cost",
+      "picture": "screens-tablet/07-t06b-inspect-per-player-cost.webp"
+    },
+    {
+      "label": "T07 Pause",
+      "picture": "screens-tablet/08-t07-pause.webp"
+    },
+    {
+      "label": "T08 Victory",
+      "picture": "screens-tablet/09-t08-victory.webp"
+    }
+  ]
+}
