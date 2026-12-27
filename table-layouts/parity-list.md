@@ -58,8 +58,8 @@ Civil War's leaders sit in the villain's place and need nothing new.
 - **A very full play area**, tested with Iron Man and 25 cards in play. Copies stack, cards use two rows, then rows scroll and say how many ready cards are out of sight. A group's heading opens every card large. On phones, upgrades and supports are one tile each, with a small picture of every card. Steps 4 to 7.
 
 - **Schemes on the left or right (Playmat):** a player asked for schemes on the right. Drawn at every size as a choice in Table view, with left as the default. Face-off doesn't need it, because its schemes run across the top. Agreed on December 27.
-- **Couch mode:** missing from this list until December 27. Must stay intact and scale on both layouts. At 200% and up on a 1080p TV the table is only 540 high, so it uses the short table. Drawn, waiting for the owner. Rules in [build-notes.md](build-notes.md).
-- **Drag to attack and thwart:** new, from [issue 1341](https://github.com/quincarter/marvel-champions-digital-game/issues/1341). Desktop and tablets only, and only as an extra way. Buttons, clicks, keyboard and controller stay as they are. Drawn, waiting for the owner. Rules in [build-notes.md](build-notes.md).
+- **Couch mode:** missing from this list until December 27. Must stay intact and scale on both layouts. At 200% and up on a 1080p TV the table is only 540 high, so it uses the short table. Agreed on December 27. Rules in [build-notes.md](build-notes.md).
+- **Drag to attack and thwart:** new, from [issue 1341](https://github.com/quincarter/marvel-champions-digital-game/issues/1341). Desktop and tablets only, and only as an extra way. Buttons, clicks, keyboard and controller stay as they are. Agreed on December 27. Rules in [build-notes.md](build-notes.md).
 
 ## Drawn already
 
