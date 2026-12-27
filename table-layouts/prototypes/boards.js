@@ -2372,5 +2372,77 @@ const BOARDS = {
   "W": 375,
   "H": 667,
   "kind": "view"
+ },
+ "Playmat-drag-desktop": {
+  "title": "Playmat: drag to attack and thwart, desktop",
+  "page": "drag",
+  "w": 1440,
+  "h": 964,
+  "live": 1,
+  "L": "A",
+  "ph": false,
+  "W": 1440,
+  "H": 900,
+  "kind": "drag"
+ },
+ "Playmat-drag-tablet": {
+  "title": "Playmat: drag to attack and thwart, tablet, landscape",
+  "page": "drag",
+  "w": 1180,
+  "h": 790,
+  "live": 1,
+  "L": "A",
+  "ph": false,
+  "W": 1440,
+  "H": 900,
+  "kind": "drag"
+ },
+ "Playmat-drag-tablet-tall": {
+  "title": "Playmat: drag to attack and thwart, tablet, portrait",
+  "page": "drag",
+  "w": 820,
+  "h": 1244,
+  "live": 1,
+  "L": "A",
+  "ph": true,
+  "W": 820,
+  "H": 1180,
+  "kind": "drag"
+ },
+ "Faceoff-drag-desktop": {
+  "title": "Face-off: drag to attack and thwart, desktop",
+  "page": "drag",
+  "w": 1440,
+  "h": 964,
+  "live": 1,
+  "L": "B",
+  "ph": false,
+  "W": 1440,
+  "H": 900,
+  "kind": "drag"
+ },
+ "Faceoff-drag-tablet": {
+  "title": "Face-off: drag to attack and thwart, tablet, landscape",
+  "page": "drag",
+  "w": 1180,
+  "h": 790,
+  "live": 1,
+  "L": "B",
+  "ph": false,
+  "W": 1440,
+  "H": 900,
+  "kind": "drag"
+ },
+ "Faceoff-drag-tablet-tall": {
+  "title": "Face-off: drag to attack and thwart, tablet, portrait",
+  "page": "drag",
+  "w": 820,
+  "h": 1244,
+  "live": 1,
+  "L": "B",
+  "ph": true,
+  "W": 820,
+  "H": 1180,
+  "kind": "drag"
  }
 };

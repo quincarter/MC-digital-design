@@ -1,6 +1,6 @@
 # Every animation, one by one
 
-66 animations. You don't need to watch anything to follow them: each one has a description, a strip of still frames in order with the
+67 animations. You don't need to watch anything to follow them: each one has a description, a strip of still frames in order with the
 time on each frame, and a table of what moves when. Times are milliseconds from the press.
 
 **The code wins.** Where the game and these drawings differ, the game is right. Lengths were tuned in the drawings, and the
@@ -33,7 +33,7 @@ Rules for all of them:
 
 - **The table and its layout:** [Playmats roll out](#roll-out), [Table view: change to Playmat](#switch-to-playmat), [Table view: change to Face-off](#switch-to-face-off), [Table view: change to Classic](#switch-to-classic), [Schemes move to the other side (Playmat)](#schemes-change-side)
 - **Setting the table:** [The table is set, one card at a time](#table-setup), [Mulligan](#mulligan)
-- **A turn:** [A hero or ally attacks](#attack), [A hero or ally thwarts](#thwart), [An attack event flies into its target](#attack-event), [A thwart event flies into a scheme](#thwart-event)
+- **A turn:** [A hero or ally attacks](#attack), [A hero or ally thwarts](#thwart), [Dragging onto a target](#drag-attack), [An attack event flies into its target](#attack-event), [A thwart event flies into a scheme](#thwart-event)
 - **The villain phase:** [The "Villain phase" banner](#phase-banner), [Threat goes onto the scheme](#threat-added), [A boost card is dealt](#boost-dealt), [A character steps up to defend](#defend), [The boost card turns over in a spotlight](#boost-flip), [The villain attacks, with an event played in reply](#villain-attack), [A minion attacks](#minion-attack), [An attack defeats an ally](#ally-defeated), [Encounter cards are dealt facedown](#encounter-dealt), [An encounter card is revealed](#encounter-reveal), [The revealed card takes effect](#encounter-effect)
 - **Speech bubbles and campaigns:** [A speech bubble pops open](#speech-bubble), [Campaign: the issue's own mat rolls out](#campaign-roll-out), [Campaign: the issue is lost](#campaign-lost)
 - **Changing form:** [Hero to alter-ego, and back](#form-flip), [A hero grows (Ant-Man, Wasp)](#form-grow), [Vision turns solid](#form-solid), [Spectrum changes energy form](#form-energy)
@@ -137,7 +137,7 @@ The old table fades out and the Classic table rises 18 px into place as one piec
 Every card on the villain mat slides straight to its mirrored place, all at the same time. The hero mat stays still.
 
 - **Length:** 460 ms
-- **Sounds:** `layout-switch` at 0
+- **Sounds:** `mat-ends-swap` at 0, once for each change
 - **Strips:** [Desktop](animations/schemes-change-side-desktop.webp) · [Phone](animations/schemes-change-side-phone.webp)
 - **Play it:** [Desktop](prototypes/play.html?board=Playmat-side-desktop&manual&do=way:turn&do=side:0) · [Phone](prototypes/play.html?board=Playmat-side-phone&manual&do=way:turn&do=side:0)
 
@@ -267,6 +267,32 @@ The same shape as an attack, but softer: a blue line, a gentler push and a blue 
 | 1545 to 2305 | 1050  | -2, -1 (2, 760 apart) | fades, moves, turns or changes size | ease-out |
 | 2305         | 220   | flash or dimming      | fades                               | linear   |
 | 2305         | 300   | Jessica Jones         | moves, turns or changes size        | linear   |
+
+<a id="drag-attack"></a>
+
+### Dragging onto a target
+
+Desktop and tablets only, and one more way beside the buttons. Rules: "Drag to attack and thwart" in [build-notes.md](build-notes.md).
+
+While the pointer is down nothing runs on a clock: the arrow follows the pointer and snaps to a target. The table dims in 140 ms when the drag
+starts. On release over a target the attacker leans back and strikes at once, with no separate aim line. Cancelling fades the arrow and the dimming in 180 ms.
+Dragging an exhausted character shakes it for 260 ms and shows the reason for 1,900 ms. Times below are from the release.
+
+- **Length:** 1,331 ms. With an ally's own damage, 2,000 ms
+- **Sounds:** `lunge` at 331, `basic-attack` at 331, or `basic-thwart` at 331 for a scheme. Picking up and snapping are silent
+- **Strips:** [Playmat, desktop](animations/drag-attack-playmat.webp) · [Face-off, desktop](animations/drag-attack-face-off.webp)
+- **Play it:** [Playmat, desktop](prototypes/play.html?board=Playmat-drag-desktop) · [Face-off, desktop](prototypes/play.html?board=Faceoff-drag-desktop) · [Playmat, tablet upright](prototypes/play.html?board=Playmat-drag-tablet-tall)
+- **Video:** [drag-playmat-desktop](videos/drag-playmat-desktop.mp4) · [drag-face-off-desktop](videos/drag-face-off-desktop.mp4) · [drag-playmat-tablet](videos/drag-playmat-tablet.mp4)
+
+![Dragging onto a target](animations/drag-attack-playmat.webp)
+
+| Starts | Lasts | What                                       | How                                 | Easing       |
+| ------ | ----- | ------------------------------------------ | ----------------------------------- | ------------ |
+| 0      | 920   | the attacker (a portrait card on Face-off) | leans back, strikes, goes home      | Set per step |
+| 331    | 1000  | the number, or "Tough!"                    | fades, moves, turns or changes size | linear       |
+| 331    | 300   | the target                                 | shakes                              | linear       |
+| 900    | 420   | a target that is defeated or cleared       | falls away, fades                   | ease-in      |
+| 1000   | 1000  | an ally's own damage                       | fades, moves, turns or changes size | linear       |
 
 <a id="attack-event"></a>
 

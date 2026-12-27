@@ -12939,6 +12939,534 @@ const mountVP = (() => {
       if (this.pad && this.pad.sync) this.pad.sync();
     }
   }
+  // ---- drag a hero or ally onto an enemy or a scheme (desktop and tablets; phones keep pressing)
+  const DRAG = 12;
+  const jess = (s) => {
+    const L = s.al || s.allies;
+    L.forEach((a) => {
+      if (a.c == "01059") a.atk = [["THW", 1 + s.sides.length, T], a.atk[1]];
+    });
+    return s;
+  };
+  GT.drag = {
+    turn: {
+      t: "A turn",
+      say: "Drag a hero or ally onto an enemy or a scheme. A plain click still works.",
+      st: () => jess({ ...base(), log: "Drag Spider-Man onto an enemy or a scheme" }),
+    },
+    stop: {
+      t: "Guard and Crisis",
+      say: "Drag onto Rhino or The Break-In! to see why you can't. Black Cat is exhausted.",
+      st: () => jess({ ...crowd(), log: "Hydra Mercenary has Guard, Crowd Control has Crisis" }),
+    },
+    full: {
+      t: "Very full",
+      say: "25 of your cards, 4 minions and 3 side schemes.",
+      st: () => ({ ...FULL(), use: {} }),
+    },
+    keys: {
+      t: "Keyboard, controller",
+      say: "Nothing changes here: press Attack, then use the arrow keys or a controller. The same arrow shows.",
+      st: () => jess({ ...base(), log: "Press Attack, then pick with the arrow keys" }),
+      aim: "hero.atk",
+    },
+  };
+  class DG extends GX {
+    constructor(...a) {
+      super(...a, "drag");
+      const g = this.pg;
+      g.addEventListener("pointerdown", (e) => this.down(e));
+      g.addEventListener("pointermove", (e) => this.move(e));
+      g.addEventListener("pointerup", (e) => this.up(e));
+      g.addEventListener("pointercancel", () => this.drop());
+      g.addEventListener("contextmenu", (e) => e.preventDefault());
+      g.addEventListener("dragstart", (e) => e.preventDefault());
+      g.addEventListener("click", (e) => this.tap(e));
+      g.style.touchAction = "none";
+      g.style.userSelect = g.style.webkitUserSelect = "none";
+      window.addEventListener(
+        "keydown",
+        (e) => {
+          if (e.code == "Escape" && this.dg) {
+            this.drop();
+            e.preventDefault();
+            e.stopImmediatePropagation();
+          }
+        },
+        true,
+      );
+      const loop = () => {
+        if (this.pm && !this.done) this.follow();
+        requestAnimationFrame(loop);
+      };
+      loop();
+    }
+    hero(h) {
+      this.dg = this.pm = null;
+      super.hero(h);
+      if (this.d.aim) this.a_aim(this.d.aim);
+    }
+    draw(o) {
+      super.draw(o);
+      if (this.s.al) this.lanes();
+      if (o && o.quiet) return;
+      [...this.pg.querySelectorAll("button")].forEach((b) => {
+        const m = /(Thwart|Attack)$/.exec(b.textContent.trim());
+        if (m && !b.dataset.v && !this.s.hero.exh) {
+          b.dataset.v = "aim:hero." + (m[1] == "Attack" ? "atk" : "thw");
+          b.style.pointerEvents = "auto";
+        }
+      });
+      this.sources().forEach((x) => {
+        const e = x.el;
+        if (!e) return;
+        e.style.cursor = x.exh ? "pointer" : "grab";
+        const l = e.closest("[data-pk]");
+        e.style.touchAction = l && l.scrollWidth > l.clientWidth + 2 ? "pan-x" : "none";
+      });
+    }
+    // ---- where things are, read from the table as it is drawn now
+    at(e) {
+      const R = this.pg.getBoundingClientRect(),
+        z = R.width / this.W;
+      return [(e.clientX - R.x) / z, (e.clientY - R.y) / z];
+    }
+    rect(k) {
+      if (this.L == "B" && !this.ph && k == "hero") return [4, 52, 268, 640];
+      if (this.L == "B" && !this.ph && k == "vil") return [1168, 52, 268, 640];
+      const e = this.el_(k);
+      if (!e) return this.pos[k] || null;
+      const R = this.pg.getBoundingClientRect(),
+        z = R.width / this.W;
+      let b = this.face(e).getBoundingClientRect(),
+        x0 = b.left,
+        x1 = b.right;
+      const l = e.closest("[data-pk]");
+      if (l) {
+        const c = l.getBoundingClientRect();
+        x0 = Math.max(x0, c.left);
+        x1 = Math.min(x1, c.right);
+        if (x1 - x0 < 14 * z) return null;
+      }
+      return [(x0 - R.x) / z, (b.y - R.y) / z, (x1 - x0) / z, b.height / z];
+    }
+    // the wrapper of a card in a scrolling row has no height of its own
+    face(e) {
+      return (e.offsetHeight ? e : e.firstElementChild) || e;
+    }
+    el_(k) {
+      const c = k == "hero" ? this.s.hero.c : k == "vil" ? VC(this.s) : k;
+      return this.q(c) || this.q(k);
+    }
+    sources() {
+      const s = this.s,
+        n = (L, t) => (L.find((x) => x[0] == t) || [0, 0])[1];
+      return [
+        { k: "hero", c: s.hero.c, nm: s.hero.nm, thw: n(s.hero.st, "THW"), atk: n(s.hero.st, "ATK"), exh: s.hero.exh },
+        ...(s.al || s.allies).map((a) => ({
+          k: a.c,
+          c: a.c,
+          nm: N[a.c],
+          thw: n(a.atk, "THW"),
+          atk: n(a.atk, "ATK"),
+          exh: a.exh,
+          v: a.v,
+          // the damage an ally takes for using a power; Black Cat takes none for attacking
+          cost: { thw: 1, atk: a.c == "01002" ? 0 : 1 },
+        })),
+      ].map((x) => ({ ...x, el: this.el_(x.k), p: this.rect(x.k) }));
+    }
+    targets(x) {
+      const s = this.s,
+        ms = s.ms || "01097",
+        out = [],
+        guard = s.minions.find((m) => m.tag == "Guard" && !m.gone),
+        crisis = s.sides.find((d) => d.c == "01108");
+      const cost = (a) => {
+        const c = x.cost && x.cost[a];
+        return c ? `${x.nm} takes ${c}${x.v <= c ? " and is defeated" : ""}` : "";
+      };
+      const foe = (k, nm, v, o = {}) =>
+        out.push({
+          k,
+          a: "atk",
+          nm,
+          p: this.rect(k),
+          no: o.no,
+          line: o.tough ? "Removes Tough, no damage" : `${v} to ${Math.max(0, v - x.atk)} health${v <= x.atk ? ", defeated" : ""}`,
+          cost: cost("atk"),
+        });
+      const sch = (k, v, no, side) =>
+        out.push({
+          k,
+          a: "thw",
+          nm: N[k],
+          p: this.rect(k),
+          no,
+          line: `${v} to ${Math.max(0, v - x.thw)} threat${side && v <= x.thw ? ", cleared" : ""}`,
+          cost: cost("thw"),
+        });
+      foe("vil", N[VC(s)], s.vil.v, { no: guard && `${N[guard.c]} has Guard` });
+      s.minions.forEach((m) => m.gone || foe(m.c, N[m.c], m.v, { tough: m.tag == "Tough" }));
+      sch(ms, s.thr.v, crisis && "Crowd Control has Crisis");
+      s.sides.forEach((d) => sch(d.c, d.v, 0, 1));
+      return out.filter((t) => t.p);
+    }
+    // a card attached to the villain counts as the villain
+    over([x, y], ts) {
+      const inn = (p, m = 0) => p && x >= p[0] - m && x <= p[0] + p[2] + m && y >= p[1] - m && y <= p[1] + p[3] + m;
+      const t = ts.find((t) => inn(t.p));
+      if (t) return t;
+      if ((this.s.atts || []).some((c) => inn(this.rect(c)))) return ts.find((t) => t.k == "vil");
+      return ts.find((t) => inn(t.p, 10));
+    }
+    src(pt) {
+      const h = (p) => p && pt[0] >= p[0] && pt[0] <= p[0] + p[2] && pt[1] >= p[1] && pt[1] <= p[1] + p[3];
+      return this.sources().find((x) => h(x.p));
+    }
+    // ---- the press
+    down(e) {
+      if (this.dg) return this.drop();
+      this.nc = 0;
+      if (this.done) this.skip();
+      if (this.pm || this.ask || e.button || e.target.closest("button")) return;
+      const pt = this.at(e),
+        x = this.src(pt);
+      if (!x) return;
+      const l = x.el && x.el.closest("[data-pk]");
+      this.dg = { x, from: pt, id: e.pointerId, l: l && l.scrollWidth > l.clientWidth + 2 ? l : 0, touch: e.pointerType != "mouse" };
+      this.dg.hold = setTimeout(() => {
+        if (this.dg && !this.dg.on) {
+          this.nc = 1;
+          this.dg.peek = this.peekCard(x.c);
+        }
+      }, 420);
+      try {
+        this.pg.setPointerCapture(e.pointerId);
+      } catch {}
+    }
+    move(e) {
+      if (this.pm) this.mouse = e.pointerType == "mouse" || e.buttons ? this.at(e) : this.mouse;
+      const d = this.dg;
+      if (!d || e.pointerId != d.id || d.peek) return;
+      const pt = this.at(e),
+        dx = pt[0] - d.from[0],
+        dy = pt[1] - d.from[1];
+      if (d.scroll != null) {
+        d.l.scrollLeft = d.scroll - dx;
+        return;
+      }
+      if (!d.on) {
+        if (Math.hypot(dx, dy) < DRAG) return;
+        clearTimeout(d.hold);
+        this.nc = 1;
+        if (d.l && Math.abs(dx) > Math.abs(dy)) {
+          d.scroll = d.l.scrollLeft;
+          return;
+        }
+        if (d.x.exh) {
+          this.dg = null;
+          this.go(d.x.el, [{ translate: "0" }, { translate: "-6px" }, { translate: "6px" }, { translate: "-4px" }, { translate: "0" }], 260, 0, "linear", "none");
+          return this.say(`${d.x.nm} is exhausted`, d.x.p);
+        }
+        d.on = 1;
+        d.ts = this.targets(d.x);
+        this.pg.style.cursor = "grabbing";
+        this.lay(d.x, d.ts, 1);
+      }
+      d.t = this.over(pt, d.ts);
+      this.arrow(d.x, d.t, pt);
+    }
+    up(e) {
+      const d = this.dg;
+      if (!d || e.pointerId != d.id) return;
+      if (!d.on) {
+        clearTimeout(d.hold);
+        if (d.peek) d.peek.remove();
+        this.dg = null;
+        return;
+      }
+      if (d.t && !d.t.no) {
+        this.dg = null;
+        this.pg.style.cursor = "";
+        return this.strike(d.x, d.t);
+      }
+      const why = d.t;
+      this.drop();
+      if (why) this.say(`${why.nm}: ${why.no}`, why.p);
+    }
+    drop() {
+      const d = this.dg;
+      this.dg = null;
+      if (!d) return;
+      clearTimeout(d.hold);
+      if (d.peek) d.peek.remove();
+      this.pg.style.cursor = "";
+      const L = this.pg.querySelector("[data-aim]");
+      if (!L) return;
+      L.dataset.aim = "out";
+      const o = RMO() ? 1 : 180;
+      L.animate([{ opacity: 1 }, { opacity: 0 }], { duration: o, fill: "forwards" }).onfinish = () => L.remove();
+    }
+    // a plain click opens the card, as it does today, with the same two choices as buttons
+    tap(e) {
+      if (this.nc) {
+        this.nc = 0;
+        e.stopPropagation();
+        return;
+      }
+      if (e.target.closest("button") || this.ask || this.done) return;
+      const k = e.target.closest("[data-k]"),
+        x = e.clientX || e.clientY ? this.src(this.at(e)) : this.sources().find((s) => k && (s.k == k.dataset.k || s.c == k.dataset.k));
+      if (x) this.open(x);
+    }
+    open(x) {
+      this.ask = 1;
+      const b = (a, t, n, col) =>
+        `<button type="button" data-v="aim:${x.k}.${a}" aria-label="${t} with ${x.nm}" style="height:46px;padding:0 13px;border:2px solid ${INK};background:${col};color:#fff;${P};font-weight:800;font-size:13.5px;cursor:pointer">${t} ${n}</button>`;
+      this.tell(
+        x.nm,
+        x.exh ? "Exhausted" : "Ready",
+        x.exh ? this.no("Close") : b("thw", "Thwart", x.thw, T) + b("atk", "Attack", x.atk, A) + this.no("Close"),
+      );
+    }
+    peekCard(c) {
+      const h = Math.min(this.H - 120, 560),
+        w = h * 0.697;
+      return this.put(
+        box(
+          (this.W - w) / 2,
+          (this.H - h) / 2,
+          w,
+          h,
+          "z-index:90;pointer-events:none",
+          `<img src="${U(c)}" alt="" style="width:100%;height:100%;border-radius:18px;box-shadow:0 0 0 4px ${INK},0 24px 70px #000">`,
+        ),
+      );
+    }
+    say(t, p) {
+      const w = t.length * 8.2 + 34,
+        e = this.put(
+          box(
+            Math.max(8, Math.min(this.W - w - 8, p[0] + p[2] / 2 - w / 2)),
+            Math.max(4, p[1] - 44),
+            w,
+            38,
+            `z-index:79;pointer-events:none;background:${INK};color:#fff;border:2px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14.5px;white-space:nowrap`,
+            t,
+            "div",
+            'role="status"',
+          ),
+        );
+      e.animate([{ opacity: 0 }, { opacity: 1, offset: 0.08 }, { opacity: 1, offset: 0.85 }, { opacity: 0 }], 1900).onfinish = () => e.remove();
+    }
+    // ---- the aim: the table dims, what can be chosen stays lit, and an arrow follows
+    lay(x, ts, veil) {
+      const { W, H } = this,
+        ok = ts.filter((t) => !t.no),
+        hole = (p, m = 5) => `M${r(p[0] - m)} ${r(p[1] - m)}h${r(p[2] + 2 * m)}v${r(p[3] + 2 * m + 4)}h${r(-p[2] - 2 * m)}z`;
+      const old = this.pg.querySelector("[data-aim]");
+      if (old) old.remove();
+      const L = this.put(box(0, 0, W, H, "z-index:66;pointer-events:none;overflow:hidden", "", "div", 'data-aim="1"'));
+      L.innerHTML =
+        (veil
+          ? `<div data-veil style="position:absolute;inset:0;background:#0b0807a8;clip-path:path(evenodd,'M0 0H${W}V${H}H0Z${hole(x.p)}${ok.map((t) => hole(t.p)).join("")}')"></div>`
+          : "") +
+        box(x.p[0] - 5, x.p[1] - 5, x.p[2] + 10, x.p[3] + 14, `border:4px solid #fff;border-radius:10px`) +
+        ok
+          .map((t) =>
+            box(t.p[0] - 5, t.p[1] - 5, t.p[2] + 10, t.p[3] + 14, `border:3px solid ${t.a == "atk" ? "#ff5a52" : "#4aa8ff"};border-radius:10px`, "", "div", `data-ring="${t.k}"`),
+          )
+          .join("") +
+        `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" style="position:absolute;inset:0"></svg><div data-tip></div>`;
+      if (veil && !RMO()) L.firstElementChild.animate([{ opacity: 0 }, { opacity: 1 }], 140);
+    }
+    arrow(x, t, pt) {
+      const L = this.pg.querySelector('[data-aim="1"]');
+      if (!L) return;
+      const face = this.L == "B" && !this.ph && x.k == "hero",
+        a = face ? [200, 330] : [x.p[0] + x.p[2] / 2, x.p[1] + x.p[3] * 0.3],
+        b = t ? [t.p[0] + t.p[2] / 2, t.p[1] + t.p[3] * (t.p[3] > 150 ? 0.58 : 0.5)] : pt;
+      const dx = b[0] - a[0],
+        dy = b[1] - a[1],
+        d = Math.hypot(dx, dy) || 1,
+        c = [a[0] + dx * 0.5, a[1] + dy * 0.5 - Math.min(110, d * 0.2)],
+        an = Math.atan2(b[1] - c[1], b[0] - c[0]),
+        hd = 36,
+        col = !t ? "#fff" : t.no ? "#9a9187" : t.a == "atk" ? "#e8322b" : "#2f8fe6";
+      const at = (l, o) => `${r(b[0] - Math.cos(an) * l - Math.sin(an) * o)},${r(b[1] - Math.sin(an) * l + Math.cos(an) * o)}`,
+        path = `M${r(a[0])} ${r(a[1])}Q${r(c[0])} ${r(c[1])} ${at(hd * 0.7, 0).replace(",", " ")}`;
+      L.querySelector("svg").innerHTML =
+        (d > 50
+          ? `<path d="${path}" fill="none" stroke="${INK}" stroke-width="19" stroke-linecap="round"/><path d="${path}" fill="none" stroke="${col}" stroke-width="11" stroke-linecap="round"/>`
+          : "") +
+        (t && t.no
+          ? `<circle cx="${r(b[0])}" cy="${r(b[1])}" r="25" fill="${INK}"/><circle cx="${r(b[0])}" cy="${r(b[1])}" r="18" fill="none" stroke="#fff" stroke-width="6"/><path d="M${r(b[0] - 12)} ${r(b[1] - 12)}l24 24" stroke="#fff" stroke-width="6"/>`
+          : `<polygon points="${at(0, 0)} ${at(hd, 23)} ${at(hd * 0.72, 0)} ${at(hd, -23)}" fill="${col}" stroke="${INK}" stroke-width="5" stroke-linejoin="round" paint-order="stroke"/>`);
+      const key = t ? t.k : "";
+      if (L.dataset.on === key) return;
+      L.dataset.on = key;
+      L.querySelectorAll("[data-ring]").forEach((e) => {
+        const on = e.dataset.ring == key;
+        e.style.boxShadow = on ? `0 0 0 4px ${AMB},0 0 26px ${AMB}` : "";
+      });
+      const tip = L.querySelector("[data-tip]");
+      if (!t) return (tip.innerHTML = "");
+      const v = t.a == "atk" ? "Attack" : "Thwart",
+        h1 = t.no ? `Can't ${v.toLowerCase()} ${t.nm}` : `${v} ${t.nm}`,
+        l2 = t.no || t.line,
+        w = Math.max(h1.length * 10.6, l2.length * 8.2, (t.no ? "" : t.cost).length * 7.4) + 34,
+        h = !t.no && t.cost ? 76 : 57;
+      tip.innerHTML = box(
+        Math.max(6, Math.min(this.W - w - 6, t.p[0] + t.p[2] / 2 - w / 2)),
+        Math.max(3, t.p[1] - h - 8),
+        w,
+        h,
+        `background:${t.no ? INK : PAPER};color:${t.no ? "#fff" : INK};border:3px solid ${t.no ? "#fff" : INK};box-shadow:0 6px 18px #000b;padding:4px 12px;white-space:nowrap;text-align:center`,
+        `<div style="${B};font-size:21px;line-height:1.15;color:${t.no ? "#fff" : col}">${h1}</div><div style="font-weight:800;font-size:14.5px;line-height:1.3">${l2}</div>${!t.no && t.cost ? `<div style="font-weight:600;font-size:13px;line-height:1.35">${t.cost}</div>` : ""}`,
+      );
+    }
+    // ---- the way it works today: a button, then a target by click, key or controller. It gets the same arrow
+    a_aim(v) {
+      const [k, a] = v.split(".");
+      this.clear();
+      this.ask = 0;
+      this.pm = null;
+      this.draw({ actsOff: 1, corner: 1, ...(this.ph ? {} : { flip: "" }) });
+      this.ask = 1;
+      const x = this.sources().find((s) => s.k == k),
+        ts = this.targets(x).filter((t) => t.a == a);
+      this.tell(`${a == "atk" ? "Attack" : "Thwart"} with ${x.nm}`, a == "atk" ? "Choose an enemy" : "Choose a scheme", this.no("Cancel"));
+      this.lay(x, ts, 1);
+      this.pm = { x, ts };
+      this.mouse = null;
+      const ok = ts.filter((t) => !t.no);
+      ok.forEach((t) =>
+        this.put(
+          box(
+            t.p[0] - 5,
+            t.p[1] - 5,
+            t.p[2] + 10,
+            t.p[3] + 14,
+            "z-index:65;background:none;border:0;padding:0;cursor:pointer",
+            "",
+            "button",
+            `type="button" data-v="hit:${t.k}" aria-label="${t.a == "atk" ? "Attack" : "Thwart"} ${t.nm}. ${t.line}. ${t.cost}"`,
+          ),
+        ),
+      );
+      this.arrow(x, ok[0], ok[0].p);
+    }
+    follow() {
+      const { x, ts } = this.pm,
+        pe = this.pad && this.pad.on && this.pad.el,
+        f = pe || document.activeElement,
+        v = f && f.dataset && /^hit:/.test(f.dataset.v || "") ? f.dataset.v.slice(4) : null;
+      let t = v && ts.find((q) => q.k == v);
+      if (!t && !pe && this.mouse) t = this.over(this.mouse, ts);
+      if (t && t != this.pm.t) this.arrow(x, (this.pm.t = t), t.p);
+    }
+    // while a target is being picked, the keyboard and controller reach the targets and Cancel, as today
+    padOnly(S) {
+      return this.pm ? S.filter((s) => /^v:(hit:|no$)/.test(s.k)) : S;
+    }
+    padDirect(S) {
+      return this.pm ? S.filter((s) => /^v:hit:/.test(s.k)) : null;
+    }
+    a_hit(k) {
+      const { x, ts } = this.pm;
+      this.strike(x, ts.find((t) => t.k == k));
+    }
+    act(a) {
+      if (a == "no" || a.startsWith("way")) this.pm = null;
+      super.act(a);
+    }
+    // ---- the hit starts at once: the arrow has already shown where it goes
+    strike(x, t) {
+      const s = this.s,
+        atk = t.a == "atk",
+        L = this.pg.querySelector("[data-aim]");
+      this.pm = null;
+      this.ask = 0;
+      this.clear();
+      this.draw({ quiet: 1 });
+      if (L) L.remove();
+      const p = this.rect(x.k) || x.p,
+        q = this.rect(t.k) || t.p,
+        face = this.L == "B" && !this.ph && x.k == "hero",
+        el = this.el_(x.k),
+        w = face ? 190 : p[2],
+        h = face ? 230 : p[3],
+        p0 = face ? [80, 260, w, h] : p;
+      let inner;
+      if (face || !el) inner = art(x.c, 0, 0, w, h, `border-radius:8px;box-shadow:0 0 0 4px ${INK},0 0 0 7px #fff`);
+      else {
+        const c = this.face(el).cloneNode(true);
+        c.removeAttribute("data-k");
+        c.style.left = c.style.top = "0px";
+        inner = c.outerHTML;
+      }
+      const m = this.put(box(...p0, "z-index:72;pointer-events:none", inner)),
+        dx = q[0] + q[2] / 2 - p0[0] - w / 2,
+        dy = q[1] + q[3] / 2 - p0[1] - h / 2,
+        d = Math.hypot(dx, dy) || 1,
+        f = atk ? 0.86 : 0.72,
+        bk = 18 / d;
+      const tf = (k, z = 1, a = 0) => `translate(${r(dx * k)}px,${r(dy * k)}px) scale(${z}) rotate(${a}deg)`,
+        tilt = dx > 0 ? 6 : -6;
+      this.go(
+        m,
+        [
+          { opacity: 1, transform: "none", easing: "ease-out" },
+          { opacity: 1, transform: tf(-bk, 1.06, -tilt), offset: 0.14, easing: "cubic-bezier(.6,0,.9,.4)" },
+          { opacity: 1, transform: tf(f, atk ? 0.96 : 0.9, tilt), offset: 0.36, easing: "cubic-bezier(.2,.7,.3,1)" },
+          { opacity: 1, transform: "none" },
+        ],
+        920,
+        0,
+        "linear",
+        "none",
+      );
+      m.style.opacity = 0;
+      if (!face) this.hide(this.q(x.c) ? x.c : x.k, 920);
+      const hit = 331,
+        te = this.L == "B" && !this.ph && t.k == "vil" ? null : this.el_(t.k),
+        n = atk ? x.atk : x.thw,
+        mn = s.minions.find((o) => o.c == t.k),
+        sd = s.sides.find((o) => o.c == t.k),
+        tough = mn && mn.tag == "Tough",
+        dead = mn && !tough && mn.v <= n,
+        gone = sd && sd.v <= n;
+      this.word(tough ? "Tough!" : "-" + n, tough ? "#d9741f" : atk ? RED : T, q, hit, 0.85);
+      if (te)
+        this.go(te, [0, -9, 8, -5, 3, 0].map((v) => ({ translate: v + "px" })), 300, hit, "linear", "none");
+      if (te && (dead || gone))
+        this.go(te, [{ opacity: 1 }, { opacity: 0, transform: "translateY(36px) rotate(9deg) scale(.85)" }], 420, 900, "ease-in", "forwards");
+      const cost = x.cost ? x.cost[t.a] : 0;
+      if (cost) this.word("-" + cost, RED, p, 1000, 0.55);
+      this.end(() => {
+        if (atk) {
+          if (t.k == "vil") s.vil = { ...s.vil, v: Math.max(0, s.vil.v - n) };
+          else
+            s.minions = s.minions
+              .map((o) => (o.c != t.k ? o : tough ? { ...o, tag: undefined } : { ...o, v: Math.max(0, o.v - n) }))
+              .filter((o) => o.v > 0);
+        } else if (sd) {
+          s.sides = s.sides.map((o) => (o == sd ? { ...o, v: o.v - n } : o)).filter((o) => o.v > 0);
+          if (gone && sd.c == "01108") s.note = "";
+        } else s.thr = { ...s.thr, v: Math.max(0, s.thr.v - n) };
+        if (x.k == "hero") {
+          s.hero = { ...s.hero, exh: 1 };
+          s.actsOff = 1;
+        } else {
+          const L = s.al ? "al" : "allies";
+          s[L] = s[L].map((o) => (o.c == x.k ? { ...o, exh: 1, v: o.v - cost } : o)).filter((o) => o.v > 0);
+        }
+        jess(s);
+        s.log = tough ? `${x.nm} removed Tough from ${t.nm}` : atk ? `${x.nm} attacked ${t.nm} for ${n}` : `${x.nm} thwarted ${t.nm} for ${n}`;
+      });
+    }
+  }
   // the villain phase you drive, with the same switch
   class SV {
     constructor(el, L, ph, W, H, man) {
@@ -13178,6 +13706,7 @@ const mountVP = (() => {
       w.addEventListener(
         "keydown",
         (e) => {
+          if (!PAD.act && PAD.all.length == 1) PAD.act = this;
           if (PAD.act == this && this.key(e, 1)) {
             e.preventDefault();
             e.stopImmediatePropagation();
@@ -13200,7 +13729,7 @@ const mountVP = (() => {
         if (!root.isConnected) {
           if (this.was) return;
         } else this.was = 1;
-        if (PAD.act == this) this.poll(t);
+        if (PAD.act == this || (!PAD.act && PAD.all.length == 1)) this.poll(t);
         if (this.on && (!this.lt_ || t - this.lt_ > 90)) {
           this.lt_ = t;
           this.sync();
@@ -13491,7 +14020,7 @@ const mountVP = (() => {
             cl,
           });
       }
-      return out;
+      return this.o.only ? this.o.only(out) : out;
     }
     scope() {
       return (
@@ -13913,6 +14442,7 @@ const mountVP = (() => {
         W,
         table: 1,
         outer: el,
+        ...(v.padOnly ? { only: (S) => v.padOnly(S) } : {}),
         ...(v.padDirect ? { direct: (S) => v.padDirect(S) } : {}),
         ...(v.padAct ? { act: (a) => v.padAct(a) } : {}),
         ...(tv ? { scope: () => (v.scr != "table" ? v.ov : null) } : {}),
@@ -14913,7 +15443,9 @@ const mountVP = (() => {
     const v =
       kind == "side"
         ? new SD(el, L, ph, W, H)
-        : kind == "sidevp"
+        : kind == "drag"
+          ? new DG(el, L, ph, W, H)
+          : kind == "sidevp"
           ? new SV(el, L, ph, W, H, man)
           : kind == "setup"
             ? new SU(el, L, ph, W, H)
