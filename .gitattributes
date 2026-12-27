@@ -1,0 +1,5 @@
+*.mp4 binary
+*.woff2 binary
+table-layouts/animations/data/** linguist-generated -diff
+table-layouts/prototypes/** linguist-generated -diff
+game-screens/canvases/** linguist-generated -diff
