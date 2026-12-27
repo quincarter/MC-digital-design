@@ -22,6 +22,8 @@ copying, and the numbers in play are examples.
 | The villain phase                           | [screens/villain](screens/villain/), numbered in the order they come, then "The villain phase" in [animations.md](animations.md)                         |
 | A full play area, or scrolling rows         | [screens/stress](screens/stress/) and "A very full play area" in [build-notes.md](build-notes.md)                                                        |
 | Something from a campaign or a special hero | The page list below, then "What each campaign adds" in [parity-list.md](parity-list.md)                                                                  |
+| Couch mode, or any low screen               | [screens/couch](screens/couch/) and "Couch mode" in [build-notes.md](build-notes.md)                                                                     |
+| Drag to attack and thwart                   | [screens/drag](screens/drag/) and "Drag to attack and thwart" in [build-notes.md](build-notes.md)                                                        |
 | Keyboard and controller                     | [screens/keys](screens/keys/), above all `Controls-list`                                                                                                 |
 | Check that a layout is complete             | [parity-list.md](parity-list.md): everything today's table does                                                                                          |
 | Understand how the work is split            | [build-plan.md](build-plan.md)                                                                                                                           |
@@ -33,7 +35,7 @@ copying, and the numbers in play are examples.
 | [animations.md](animations.md)   | Every animation in words, with a table of what moves when                               |
 | `animations/`                    | One strip of still frames for each animation and layout, the time printed on each frame |
 | `animations/data/`               | The same animations as JSON: every keyframe, delay, duration and easing                 |
-| `screens/`                       | 591 pictures, one folder for each page                                                  |
+| `screens/`                       | 629 pictures, one folder for each page                                                  |
 | `prototypes/`                    | The playable drawings. Open [prototypes/index.html](prototypes/index.html) in a browser |
 | `videos/`                        | Screen recordings of longer flows, without sound                                        |
 | [build-notes.md](build-notes.md) | The decisions and rules                                                                 |
@@ -62,6 +64,8 @@ commented on that drawing, so ask before treating a detail as settled. "Replaced
 | [Every campaign, part 2](screens/boxb/)                  | One special piece from each campaign box, part 2                                               | Proposal agreed                                                                                       |
 | [Many villains](screens/foes/)                           | Wrecking Crew, Sinister Six, Tower Defense                                                     | Proposal agreed                                                                                       |
 | [Schemes on the left or right](screens/side/)            | Playmat only: the left or right option, at five sizes, also with the villain phase open        | Agreed: left is the default                                                                           |
+| [Drag to attack and thwart](screens/drag/)               | Dragging a hero or ally onto an enemy or a scheme, desktop and tablets                         | Waiting for the owner. Not on phones, and never instead of buttons, keyboard or controller            |
+| [Couch mode](screens/couch/)                             | Both layouts on a TV: 150%, 200%, a very full table and the villain phase                      | Waiting for the owner. Rules in [build-notes.md](build-notes.md)                                      |
 | [More on the table](screens/more/)                       | Teammates, attachments, large cards, sorting, the last villain phase                           | Proposal agreed                                                                                       |
 | [A very full play area](screens/stress/)                 | 25 cards in play, stacks, two rows, scrolling, the sheet with every card                       | No word back                                                                                          |
 | [Playing online and replays](screens/online/)            | Whose turn, ready check, requests, chat, host leaving, replays                                 | Agreed                                                                                                |
@@ -94,6 +98,7 @@ When two drawings disagree, the press-to-play page is newer than the still one.
 | `tablet`         | tablet held sideways                             |
 | `tablet-tall`    | tablet held upright                              |
 | `phone`, `pixel` | 412 x 924                                        |
+| `tv`             | 1920 x 1080, in couch mode                       |
 | `promax`         | iPhone Pro Max. `promax-side` is held sideways   |
 | `se`             | iPhone SE, 375 x 667. `se-side` is held sideways |
 

@@ -76,3 +76,79 @@ From player feedback. Page "Schemes on the left or right: press to play". Pictur
 - The option applies straight away, also in the middle of a game or villain phase: each card slides to its new place in about 0.46 s. No slide with reduced motion.
 - Anything that aims at a card (attacks, card spotlights, target rings, lesson rings, the setup deal) must read the card's current place, never a fixed side.
 - Checked in the drawing at five sizes with 1, 2, 4 and 6 villains and a very full play area: nothing overlaps or leaves the mat. The villain phase panel was checked with one villain only.
+
+## Drag to attack and thwart (desktop and tablets, drawn 2026-12-27, waiting for the owner to see it)
+
+From [issue 1341](https://github.com/quincarter/marvel-champions-digital-game/issues/1341). Pictures: [screens/drag](screens/drag/). Try it: `prototypes/play.html?board=Playmat-drag-desktop`
+and `Faceoff-drag-desktop`, also `-tablet` and `-tablet-tall`.
+
+**It is one more way, never a replacement.** The Attack and Thwart buttons, clicking a card, Inspect, picking a target with a click, keyboard
+and controller all stay exactly as they are. Phones don't get it, upright or sideways: they keep pressing. Couch mode does get it, with a mouse.
+
+What the player does:
+
+- Press your hero or one of your allies and move 12 px. The table dims. Enemies you can attack get a red ring, schemes you can thwart a blue one.
+- An arrow follows the pointer: white in the air, red on an enemy, blue on a scheme. It snaps to the target. The target decides the action: enemy = attack, scheme = thwart. There is no menu.
+- A label above the target says what will happen: "Attack Sandman / Removes Tough, no damage", "Thwart Breakin' & Takin' / 3 to 1 threat / Jessica Jones takes 1". It sits above, so a finger never covers it.
+- A target you can't choose has no ring. Over it, the arrow turns gray with a no-entry sign and the label says why: "Can't attack Rhino / Hydra Mercenary has Guard".
+- Let go on a ringed target to do it. Let go anywhere else, press Escape, or put down a second finger to cancel. Cancelling costs nothing.
+
+Rules for the build:
+
+- Only the basic attack and thwart, of the hero in hero form and of allies you control, on your turn, while nothing else is being decided. Not for events, defending, recovering, alter-ego or a teammate's cards.
+- Dragging an exhausted character shakes it and says "Black Cat is exhausted".
+- Which targets are allowed, the reason one is not, and the words in the label come from the same place as today: the engine's legal actions and `view/targeting-panel.ts`. Never work out Guard, Crisis or damage in the drag code.
+- After the drop, carry on exactly where today's flow is once a target is picked: "Thwart with?", a discard, a cost or a payment still ask when they have to. Undo covers a slip.
+- Keep today's gestures. A press without moving is a click. Holding still for 420 ms shows the card. In a row that scrolls, sideways scrolls and up or down starts the arrow (`dragAxisOf`).
+- A card attached to the villain counts as the villain. With many villains, each one is its own target.
+- Read where cards are at the moment of the drag: the schemes can be on the right, rows scroll, and stacks fold.
+- The table is drawn again while a finger is down. Keep the drag, and the arrow, outside the zones, and cancel it if the hero, ally or target is gone.
+- On Face-off the whole hero side starts the drag, and the whole villain side is the villain. The buttons on them stay buttons.
+- Turn the pointer's place into table coordinates the way the rest of the table does. Couch mode and a fixed resolution scale the whole game.
+- After the drop the hit starts at once, without the aim line that a button press gets, because the arrow has already shown it. Times are in [animations.md](animations.md#drag-attack).
+
+**Keyboard and controller:** nothing changes. Press Attack or Thwart, move between targets, Select. The same arrow and label follow the focus ring,
+so everyone sees the same information. That arrow is new for those players too.
+
+Proposed, not agreed: a switch in Settings > Controls, "Drag to attack and thwart", on by default.
+
+Tests worth having: a drop on each kind of target, a barred target, a drop on nothing, Escape, an exhausted character, a hold, a plain click, a
+sideways swipe in a scrolling row with allies in it (it must scroll and never attack), touch on both tablet sizes, no drag on phones, and the same turn by keyboard and by controller.
+
+## Couch mode (drawn 2026-12-27, waiting for the owner to see it)
+
+The owner: couch mode must stay intact and scale on the new layouts. Pictures: [screens/couch](screens/couch/).
+
+Couch mode (Settings > Display, 125% to 300%) lays the game out in a smaller space and scales that up, so everything gets bigger. The space is never
+narrower than 768 or shorter than 500, which keeps it off the phone layout. On a 1920 x 1080 TV:
+
+| Couch mode     | The layout gets  | What to draw                                                                                                      |
+| -------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------- |
+| 125%           | 1536 x 864       | The desktop drawing                                                                                               |
+| 150%           | 1280 x 720       | The desktop drawing, with full cards. The villain phase stays a side panel                                        |
+| 175%           | 1097 x 617       | The tablet sideways drawing                                                                                       |
+| 200%           | 960 x 540        | The short table, below                                                                                            |
+
+The setting doesn't offer 250% and 300% on that screen, because they would go below the limit (`couchFactorFits`). A saved choice that is too big for the window is lowered
+to it, so the smallest table is about 889 x 500. On a TV that reports 3840 x 2160, 300% is 1280 x 720.
+
+**The short table (laid out under 600 high, and not a phone).** Shrinking the desktop drawing into this height would undo couch mode: the letters grow and the
+cards shrink again. So it uses the arrangement drawn for phones held sideways, with more room:
+
+- Playmat: the two mats stand side by side, the villain's left and yours right (or the other way round with schemes on the right). The hero and the villain are full cards, everything else is a picture tile.
+- Face-off: the same two sides, schemes in one low row, tiles in two rows between them.
+- Upgrades and Supports become one tile each when they no longer fit, as on phones. Pressing one opens the sheet. Allies, minions and schemes always stay out.
+- The villain phase uses the short dock along the foot, as on an upright tablet, because a side panel would take a third of the width. The step, the question, every answer and the cards you can use now are in it. Everyone who can defend is ringed on the table.
+- It is still a table with a controller or a mouse: hover, button hints, focus rings and the tablet's rules stay. Only the placing is shared with the sideways phone. No tabs.
+
+Rules for the build:
+
+- Choose the arrangement from the laid-out size, never from `window.innerWidth`, `innerHeight` or the device. The short table is about height, so a low desktop window gets it too.
+- Anything drawn outside the canvas (Table view, Inspect, sheets, chat, menus) scales by the same amount and fits an 889 x 500 screen, scrolling inside itself if it has to.
+- Pointer, hover, drag, focus rings, flying cards and speech bubbles use laid-out coordinates. An animation moves by a share of the distance or the card's size, not by a fixed number of real pixels.
+- Nothing may be cut off at the bottom: the hand, End turn and the dock are what players lose first on a low screen.
+- Changing couch mode in the middle of a game lays the table out again at once. That is a new size, not a change of layout, so nothing rolls out again.
+- Playmats and Face-off's portraits are drawn large here: use the picture that is sharp at the real size, not at the laid-out size.
+
+Check, for both layouts and Classic: 125, 150, 175 and 200% at 1920 x 1080, 300% at 3840 x 2160, and a saved 300% on 1920 x 1080 (about 889 x 500). At each: an ordinary turn, the Iron Man stress test, the villain phase with a
+defender to choose, three or more villains, four players, the Table view panel, Inspect, and a whole turn by controller only.
