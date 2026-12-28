@@ -1,5 +1,6 @@
 <!doctype html>
-<!-- Crowded groups that fan out in place, on every size of both layouts. Open it straight from disk, no server needed:
+<!-- TURNED DOWN by the owner on 2026-12-27. Follow static/Mix-pile-pixel.html and ../REDRAW-CROWDED-GROUPS.md instead.
+     Crowded groups that fan out in place, on every size of both layouts. Open it straight from disk, no server needed:
        fan.html?layout=Playmat&size=tablet&game=wide   layout Playmat or Faceoff
                                                        size desktop, tablet (sideways), tablet-tall (upright), phone or se
                                                        game wide (Project Wideawake) or zola (a late Zola game)
@@ -50,11 +51,27 @@
     </style>
   </head>
   <body>
+    <div
+      id="old"
+      style="
+        padding: 10px 12px;
+        background: #c8102e;
+        color: #fff;
+        font:
+          800 15px/1.35 &quot;Public Sans&quot;,
+          sans-serif;
+      "
+    >
+      Not this one. The earlier phone design, Mix, is the one to follow. This
+      page will be redrawn to match it.
+    </div>
     <div id="bar"></div>
     <div id="root"></div>
     <script src="fan.js"></script>
     <script>
-      const query = new URLSearchParams(location.search || location.hash.slice(1));
+      const query = new URLSearchParams(
+        location.search || location.hash.slice(1),
+      );
       // width, height and zoom: a tablet held upright is the phone table drawn 1.35 times as large
       const SIZES = {
         desktop: [1440, 900, 1],
@@ -91,22 +108,35 @@
       const place = document.getElementById("root");
       const bare = query.has("bare");
       bar.hidden = bare;
+      if (bare) document.getElementById("old").remove();
       const labels = { game: "Game", layout: "Layout", size: "Size" };
       bar.innerHTML = Object.keys(names)
         .map(
           (key) =>
-            `<select id="pick-${key}" aria-label="${labels[key]}">${Object.keys(names[key])
-              .map((value) => `<option value="${value}">${names[key][value]}</option>`)
+            `<select id="pick-${key}" aria-label="${labels[key]}">${Object.keys(
+              names[key],
+            )
+              .map(
+                (value) =>
+                  `<option value="${value}">${names[key][value]}</option>`,
+              )
               .join("")}</select>`,
         )
         .join("");
-      for (const key in names) document.getElementById(`pick-${key}`).value = now[key];
+      for (const key in names)
+        document.getElementById(`pick-${key}`).value = now[key];
       function show() {
         const [W, H, zoom] = SIZES[now.size];
         // fits the width of the window, and its height too when that takes little off
         const wide = document.documentElement.clientWidth / W;
-        const high = (innerHeight - bar.offsetHeight) / H;
-        const fit = bare ? zoom : Math.min(zoom, wide, high > 0.8 * Math.min(zoom, wide) ? high : wide);
+        const high = (innerHeight - bar.offsetHeight - 40) / H;
+        const fit = bare
+          ? zoom
+          : Math.min(
+              zoom,
+              wide,
+              high > 0.8 * Math.min(zoom, wide) ? high : wide,
+            );
         const root = document.createElement("div");
         root.style.cssText = `position:relative;width:${W}px;height:${H}px;overflow:hidden;background:#15110e;font-family:'Public Sans',Arial,sans-serif;color:#fff;zoom:${fit};margin:0 auto`;
         place.replaceChildren(root);

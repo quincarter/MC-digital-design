@@ -45,7 +45,12 @@ The decisions behind the drawings, collected for the people building them. Decem
 Page "A very full play area: press to play", both layouts at desktop, tablet sideways, tablet upright, phone and iPhone SE.
 Test case: Iron Man, 25 cards in play. Allies 4: War Machine, Hawkeye, Vision, Mockingbird. Upgrades 14: Arc Reactor, Mark V Armor, Mark V Helmet, 2 Powered Gauntlets, 2 Rocket Boots, Endurance, 3 Tenacity, Enhanced Physique, Down Time, Deft Focus. Supports 7: Pepper Potts, Stark Tower, The Triskelion, Avengers Tower, Avengers Mansion, Helicarrier, Quincarrier. Also test it against 4 minions and 3 side schemes, and the 13-card case from issue 119.
 
-**Changed on 2026-12-27, at the owner's ask:** every group now fans out in place on every size, and only its heading opens the sheet. On phones a group
+> [!WARNING]
+> **Turned down by the owner on December 27, 2026. Don't build this version.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
+(Turned down, see the warning) **Changed on 2026-12-27, at the owner's ask:** every group now fans out in place on every size, and only its heading opens the sheet. On phones a group
 of more than 6 opens the sheet. [crowded-areas.md](crowded-areas.md) has the rules and wins over the list below where they differ, which is
 marked. Play it: `prototypes/fan.html`.
 

@@ -1329,6 +1329,11 @@ The step's usual burst plays on its target and the log line changes.
 
 ### Thumb through a closed stack
 
+> [!WARNING]
+> **The new look was turned down by the owner on December 27, 2026. Only the tablet strip here is turned down: the swipe itself is right, on the phone strip.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
 Swipe sideways on a closed stack and its cards come to the front one after another, under the finger, without fanning the stack out. The
 stack keeps its width: only the wide front place moves along, and the other cards stay as strips. Letting go keeps the card you stopped on
 in front. The owner singled this one out as good, so keep it on every size and in both layouts.
@@ -1360,6 +1365,11 @@ in front. The owner singled this one out as good, so keep it on every size and i
 
 ### A stack fans out in place
 
+> [!WARNING]
+> **Turned down by the owner on December 27, 2026. Don't build this version.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
 Press the front card of a stack and its cards spread out into full, readable cards where they lie, while every other group shrinks to
 make room. Nothing is covered. Folding back is the same in reverse, and opening another stack folds the first as the second opens. It works for
 every group, on every size of both layouts. On phones a group of more than 6 opens the sheet instead. All the rules:
@@ -1386,6 +1396,11 @@ every group, on every size of both layouts. On phones a group of more than 6 ope
 
 ### A minion's attachments fan out
 
+> [!WARNING]
+> **Turned down by the owner on December 27, 2026. Don't build this version.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
 Press the amber "+2" on a minion. It steps out in full, its attachments come out from under it to lie beside it, and the other minions move
 together, still showing their health. "Close" folds it back: the attachments slide under their minion again, never to the discard pile.
 
@@ -1406,6 +1421,11 @@ together, still showing their health. "Close" folds it back: the attachments sli
 <a id="sheet-opens"></a>
 
 ### See every card in a group
+
+> [!WARNING]
+> **No longer opens from a stack or a heading (the owner, December 27, 2026).** Only for a forced choice that is out of sight. Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
 
 A sheet with every upgrade, large, slides up from the bottom over your own side only.
 

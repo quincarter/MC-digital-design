@@ -1,5 +1,8 @@
 # The new table layouts: designs, prototypes and animations
 
+> [!IMPORTANT]
+> Working on stacks, fanning out or a crowded table? Read [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md) first.
+
 Everything drawn for the two new table layouts, **Playmat** and **Face-off** (issue
 [#659](https://github.com/quincarter/marvel-champions-digital-game/issues/659)), as plain files. You need no design tool and no account.
 Nothing here ships with the game. Paths that start with `packages/` or `docs/` are in the [game's repo](https://github.com/quincarter/marvel-champions-digital-game).
@@ -67,7 +70,7 @@ commented on that drawing, so ask before treating a detail as settled. "Replaced
 | [Drag to attack and thwart](screens/drag/)               | Dragging a hero or ally onto an enemy or a scheme, desktop and tablets                                                     | Agreed. Not on phones, and never instead of buttons, keyboard or controller                           |
 | [Couch mode](screens/couch/)                             | Both layouts on a TV: 150%, 200%, a very full table and the villain phase                                                  | Agreed. Rules in [build-notes.md](build-notes.md)                                                     |
 | [More on the table](screens/more/)                       | Teammates, attachments, large cards, sorting, the last villain phase                                                       | Proposal agreed                                                                                       |
-| [Crowded groups that fan out](screens/fan/)              | Stacks you can thumb through and fan out in place, both layouts, five sizes. Rules in [crowded-areas.md](crowded-areas.md) | Asked for by the owner, drawn 2026-12-27. Newer than Crowded phone and A very full play area          |
+| [Crowded groups that fan out](screens/fan/)              | Stacks you can thumb through and fan out in place, both layouts, five sizes. Rules in [crowded-areas.md](crowded-areas.md) | **Turned down 2026-12-27: don't build.** See [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md)     |
 | [A very full play area](screens/stress/)                 | 25 cards in play, stacks, two rows, scrolling, the sheet with every card                                                   | No word back                                                                                          |
 | [Playing online and replays](screens/online/)            | Whose turn, ready check, requests, chat, host leaving, replays                                                             | Agreed                                                                                                |
 | [Getting to the view settings](screens/view/)            | The Table view panel, its three ways in, your own picture, mats to unlock, and changing layout                             | Agreed, except how mats unlock and that your own picture stays on your device: no word back           |

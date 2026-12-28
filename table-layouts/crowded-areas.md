@@ -1,5 +1,10 @@
 # Crowded areas: what a group does when it is full
 
+> [!WARNING]
+> **Turned down by the owner on December 27, 2026. Don't build this version.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
 For the builders of the Playmat and Face-off layouts. Paths are in [MC-digital-design](https://github.com/quincarter/MC-digital-design), under
 `table-layouts/`.
 
