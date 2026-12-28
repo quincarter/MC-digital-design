@@ -10,6 +10,7 @@ Flight Games and Marvel.
 | ----------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------ |
 | [table-layouts/](table-layouts/README.md) | The new table layouts, **Playmat** and **Face-off** (December 2026), with all the animations | Being built now                            |
 | [game-screens/](game-screens/README.md)   | The first designs of the whole game (September to October 2026): every screen, campaigns, guided mode, villain phase, statistics | Nearly all built. Kept as a reference |
+| [room-server/](room-server/README.md)     | The admin panel for a self-hosted room server, and what its players see (December 2026)       | Built. Kept as a reference                 |
 
 ## Where to start
 
@@ -19,13 +20,15 @@ Flight Games and Marvel.
 | The table in the Playmat or Face-off layout                     | [table-layouts/README.md](table-layouts/README.md), which has a list of what to look at for each job                       |
 | The table in the Classic layout (today's table)                 | "The table" in [game-screens/README.md](game-screens/README.md)                                                            |
 | Title, setup, heroes, decks, pause, victory, campaigns, lessons | [game-screens/README.md](game-screens/README.md)                                                                           |
+| The room server's admin panel, joining a self-hosted room       | [room-server/README.md](room-server/README.md)                                                                             |
 | Colors, type, borders, buttons                                  | [The components picture](game-screens/screens/components/01-components.webp)                                               |
 
 ## Which one is right when they disagree
 
 1. **The game.** What the code does today wins over any drawing, unless the task is to make it match the drawing.
 2. **`table-layouts/`**, for Playmat and Face-off. Each page there says if it is agreed, waiting for an answer, or replaced.
-3. **`game-screens/`**, for everything else.
+3. **`room-server/`**, for the room server's admin panel.
+4. **`game-screens/`**, for everything else.
 
 Paths that start with `packages/`, `docs/` or `art/` are in the
 [game's repo](https://github.com/quincarter/marvel-champions-digital-game), not here.

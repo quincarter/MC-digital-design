@@ -1,0 +1,122 @@
+[
+  {
+    "label": "Sign in",
+    "picture": "01-sign-in.webp",
+    "canvas": "SignIn.dc.html"
+  },
+  {
+    "label": "Choose a password",
+    "picture": "02-choose-a-password.webp",
+    "canvas": "NewPassword.dc.html"
+  },
+  {
+    "label": "Setup 1: Name",
+    "picture": "03-setup-1-name.webp",
+    "canvas": "SetupName.dc.html"
+  },
+  {
+    "label": "Setup 2: Network",
+    "picture": "04-setup-2-network.webp",
+    "canvas": "SetupNetwork.dc.html"
+  },
+  {
+    "label": "Setup 3: Who can join",
+    "picture": "05-setup-3-who-can-join.webp",
+    "canvas": "SetupJoin.dc.html"
+  },
+  {
+    "label": "Setup 4: Branding",
+    "picture": "06-setup-4-branding.webp",
+    "canvas": "SetupBrand.dc.html"
+  },
+  {
+    "label": "Overview",
+    "picture": "07-overview.webp",
+    "canvas": "Main.dc.html"
+  },
+  {
+    "label": "People",
+    "picture": "08-people.webp",
+    "canvas": "People.dc.html"
+  },
+  {
+    "label": "Rooms",
+    "picture": "09-rooms.webp",
+    "canvas": "Rooms.dc.html"
+  },
+  {
+    "label": "Room: Friday night",
+    "picture": "10-room.webp",
+    "canvas": "Room.dc.html"
+  },
+  {
+    "label": "Room: Friday night, after pressing Remove Sam",
+    "picture": "11-room-remove-someone.webp",
+    "canvas": "Room.dc.html"
+  },
+  {
+    "label": "Network",
+    "picture": "12-network.webp",
+    "canvas": "Network.dc.html"
+  },
+  {
+    "label": "Content",
+    "picture": "13-content.webp",
+    "canvas": "Content.dc.html"
+  },
+  {
+    "label": "Admins",
+    "picture": "14-admins.webp",
+    "canvas": "Admins.dc.html"
+  },
+  {
+    "label": "Server",
+    "picture": "15-server.webp",
+    "canvas": "Server.dc.html"
+  },
+  {
+    "label": "Phone: Overview",
+    "picture": "16-phone-overview.webp",
+    "canvas": "PhoneOverview.dc.html"
+  },
+  {
+    "label": "Phone: People",
+    "picture": "17-phone-people.webp",
+    "canvas": "PhonePeople.dc.html"
+  },
+  {
+    "label": "Phone: Rooms",
+    "picture": "18-phone-rooms.webp",
+    "canvas": "PhoneRooms.dc.html"
+  },
+  {
+    "label": "Phone: Room",
+    "picture": "19-phone-room.webp",
+    "canvas": "PhoneRoom.dc.html"
+  },
+  {
+    "label": "Phone: Room, after pressing Remove Sam",
+    "picture": "20-phone-room-remove-someone.webp",
+    "canvas": "PhoneRoom.dc.html"
+  },
+  {
+    "label": "Phone: More",
+    "picture": "21-phone-more.webp",
+    "canvas": "PhoneMore.dc.html"
+  },
+  {
+    "label": "In the game: opening a join link",
+    "picture": "22-game-open-a-join-link.webp",
+    "canvas": "PlayerLink.dc.html"
+  },
+  {
+    "label": "In the game: joining",
+    "picture": "23-game-join.webp",
+    "canvas": "PlayerJoin.dc.html"
+  },
+  {
+    "label": "In the game: lobby with your branding",
+    "picture": "24-game-lobby-with-branding.webp",
+    "canvas": "PlayerLobby.dc.html"
+  }
+]

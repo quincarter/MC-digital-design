@@ -1,0 +1,289 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-11T21:25:00Z"
+ },
+ "title": "Room server admin design",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "SignIn.dc.html": {
+   "x": 0,
+   "y": 240,
+   "w": 720,
+   "h": 760,
+   "title": "Sign in",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "NewPassword.dc.html": {
+   "x": 800,
+   "y": 240,
+   "w": 720,
+   "h": 760,
+   "title": "Choose a password",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SetupName.dc.html": {
+   "x": 0,
+   "y": 1400,
+   "w": 720,
+   "h": 760,
+   "title": "Setup 1: Name",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SetupNetwork.dc.html": {
+   "x": 800,
+   "y": 1400,
+   "w": 720,
+   "h": 760,
+   "title": "Setup 2: Network",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SetupJoin.dc.html": {
+   "x": 1600,
+   "y": 1400,
+   "w": 720,
+   "h": 760,
+   "title": "Setup 3: Who can join",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "SetupBrand.dc.html": {
+   "x": 2400,
+   "y": 1400,
+   "w": 720,
+   "h": 760,
+   "title": "Setup 4: Branding",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "PlayerLink.dc.html": {
+   "x": 0,
+   "y": 2560,
+   "w": 720,
+   "h": 760,
+   "title": "In the game: opening a join link",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "PlayerJoin.dc.html": {
+   "x": 800,
+   "y": 2560,
+   "w": 720,
+   "h": 760,
+   "title": "In the game: joining",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "PlayerLobby.dc.html": {
+   "x": 1600,
+   "y": 2560,
+   "w": 1440,
+   "h": 760,
+   "title": "In the game: lobby with your branding",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Main.dc.html": {
+   "x": 0,
+   "y": 3720,
+   "w": 1440,
+   "h": 858,
+   "title": "Overview",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "People.dc.html": {
+   "x": 1520,
+   "y": 3720,
+   "w": 1440,
+   "h": 1610,
+   "title": "People",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Rooms.dc.html": {
+   "x": 3040,
+   "y": 3720,
+   "w": 1440,
+   "h": 763,
+   "title": "Rooms",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Room.dc.html": {
+   "x": 0,
+   "y": 5730,
+   "w": 1440,
+   "h": 835,
+   "title": "Room: Friday night",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Network.dc.html": {
+   "x": 1520,
+   "y": 5730,
+   "w": 1440,
+   "h": 926,
+   "title": "Network",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Content.dc.html": {
+   "x": 3040,
+   "y": 5730,
+   "w": 1440,
+   "h": 942,
+   "title": "Content",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Admins.dc.html": {
+   "x": 0,
+   "y": 7072,
+   "w": 1440,
+   "h": 844,
+   "title": "Admins",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Server.dc.html": {
+   "x": 1520,
+   "y": 7072,
+   "w": 1440,
+   "h": 1288,
+   "title": "Server",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "PhoneOverview.dc.html": {
+   "x": 0,
+   "y": 8760,
+   "w": 390,
+   "h": 844,
+   "title": "Phone: Overview",
+   "is_interactive": true
+  },
+  "PhonePeople.dc.html": {
+   "x": 470,
+   "y": 8760,
+   "w": 390,
+   "h": 844,
+   "title": "Phone: People",
+   "is_interactive": true
+  },
+  "PhoneRooms.dc.html": {
+   "x": 940,
+   "y": 8760,
+   "w": 390,
+   "h": 844,
+   "title": "Phone: Rooms",
+   "is_interactive": true
+  },
+  "PhoneRoom.dc.html": {
+   "x": 1410,
+   "y": 8760,
+   "w": 390,
+   "h": 844,
+   "title": "Phone: Room",
+   "is_interactive": true
+  },
+  "PhoneMore.dc.html": {
+   "x": 1880,
+   "y": 8760,
+   "w": 390,
+   "h": 844,
+   "title": "Phone: More",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "SignIn.dc.html",
+  "NewPassword.dc.html",
+  "SetupName.dc.html",
+  "SetupNetwork.dc.html",
+  "SetupJoin.dc.html",
+  "SetupBrand.dc.html",
+  "PlayerLink.dc.html",
+  "PlayerJoin.dc.html",
+  "PlayerLobby.dc.html",
+  "People.dc.html",
+  "Rooms.dc.html",
+  "Room.dc.html",
+  "Network.dc.html",
+  "Content.dc.html",
+  "Admins.dc.html",
+  "Server.dc.html",
+  "PhoneOverview.dc.html",
+  "PhonePeople.dc.html",
+  "PhoneRooms.dc.html",
+  "PhoneRoom.dc.html",
+  "PhoneMore.dc.html"
+ ],
+ "notes": {
+  "t0": {
+   "x": 0,
+   "y": 0,
+   "text": "Signing in",
+   "kind": "title1",
+   "maxW": 1520
+  },
+  "t1": {
+   "x": 0,
+   "y": 1160,
+   "text": "First-time setup: every step can be skipped and changed later",
+   "kind": "title1",
+   "maxW": 3120
+  },
+  "t2": {
+   "x": 0,
+   "y": 2320,
+   "text": "What players see in the game",
+   "kind": "title1",
+   "maxW": 3040
+  },
+  "t3": {
+   "x": 0,
+   "y": 3480,
+   "text": "What is going on right now",
+   "kind": "title1",
+   "maxW": 4480
+  },
+  "t4": {
+   "x": 0,
+   "y": 5490,
+   "text": "One room, the network and content",
+   "kind": "title1",
+   "maxW": 4480
+  },
+  "t5": {
+   "x": 0,
+   "y": 6832,
+   "text": "Admins and the server",
+   "kind": "title1",
+   "maxW": 2960
+  },
+  "t6": {
+   "x": 0,
+   "y": 8520,
+   "text": "On a phone",
+   "kind": "title1",
+   "maxW": 2270
+  },
+  "sample": {
+   "x": 1600,
+   "y": 240,
+   "w": 480,
+   "text": "Names, rooms and addresses are sample data.\n\nPress Play on a screen to click through it. In Friday night, press Remove next to Sam to see how removing someone works."
+  }
+ },
+ "designSystems": []
+}

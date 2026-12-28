@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Setup 2: Network</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="./vendor/fonts.css">
+<style>
+body{margin:0}
+a{color:#1f57a3}a:hover{color:#14110e}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0!important}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #1f5fa8;outline-offset:2px}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #14110e; color: #14110e; font-family: 'Public Sans', sans-serif; font-size: 15px; line-height: 1.45; display: flex; justify-content: center; align-items: center; padding: 24px 16px; box-sizing: border-box"><main style="width: 100%; max-width: 620px; box-sizing: border-box; background: #f4efe3; padding: 32px clamp(16px, 5vw, 32px); display: flex; flex-direction: column; gap: 20px"><ol aria-label="Setup steps" style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px"><li  style="border-top: 6px solid #c8102e; padding-top: 6px; font-size: 13px; font-weight: 400">Name</li><li aria-current="step" style="border-top: 6px solid #c8102e; padding-top: 6px; font-size: 13px; font-weight: 800">Network</li><li  style="border-top: 6px solid #cbc2b0; padding-top: 6px; font-size: 13px; font-weight: 400">Who can join</li><li  style="border-top: 6px solid #cbc2b0; padding-top: 6px; font-size: 13px; font-weight: 400">Branding</li></ol><div><h1 style="margin: 0; font-family: Bangers, sans-serif; font-weight: 400; letter-spacing: 1.5px; font-size: 36px; line-height: 1.1">Who will connect?</h1><p style="margin: 8px 0 0">This picks the steps you see next. You can change it later under Network.</p></div><div role="group" aria-label="Who will connect" style="display: flex; flex-direction: column; gap: 8px"><button type="button" aria-pressed="true" style="display: block; width: 100%; box-sizing: border-box; text-align: left; font-family: inherit; color: #14110e; cursor: pointer; padding: 14px 16px; border: 2px solid #14110e; background: #f2b01e"><span style="display: block; font-size: 16px; font-weight: 800">Friends over the internet</span><span style="display: block; font-size: 14px; line-height: 1.45; margin-top: 2px">You need a web address with HTTPS. The panel writes the setup for you and tests it.</span></button><button type="button" aria-pressed="false" style="display: block; width: 100%; box-sizing: border-box; text-align: left; font-family: inherit; color: #14110e; cursor: pointer; padding: 14px 16px; border: 2px solid #14110e; background: #ffffff"><span style="display: block; font-size: 16px; font-weight: 800">Only people on my home network</span><span style="display: block; font-size: 14px; line-height: 1.45; margin-top: 2px">Nothing to open on your router. Players use the desktop app with this server's home address.</span></button></div><div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="addr" style="font-size: 14px; font-weight: 700">Your web address</label><input id="addr" type="text" value="rooms.example.com"  style="box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 12px; border: 2px solid #14110e; border-radius: 0; background: #ffffff; color: #14110e; font-size: 16px; font-family: 'IBM Plex Mono', monospace"><div style="font-size: 13px; line-height: 1.45; color: #5c5347">You can fill this in later.</div></div><p style="margin: 0; font-size: 14px; color: #5c5347">The game's website and phone apps only connect over HTTPS, even at home.</p><div style="display: flex; flex-wrap: wrap; gap: 8px; border-top: 2px solid #14110e; padding-top: 20px"><a href="SetupName.dc.html" style="background: #f4efe3; color: #14110e; border: 2px solid #14110e; box-sizing: border-box; min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; padding: 0 10px">Back</a><a href="Main.dc.html" style="background: #f4efe3; color: #14110e; border: 2px solid #14110e; box-sizing: border-box; min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; padding: 0 10px; margin-left: auto">Skip setup</a><a href="SetupJoin.dc.html" style="background: #c8102e; color: #f4efe3; border: 2px solid #c8102e; box-sizing: border-box; min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; padding: 0 12px">Continue</a></div></main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":720,"height":760}}'>
+class Component extends DCLogic {
+
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
