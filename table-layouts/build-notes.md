@@ -45,15 +45,19 @@ The decisions behind the drawings, collected for the people building them. Decem
 Page "A very full play area: press to play", both layouts at desktop, tablet sideways, tablet upright, phone and iPhone SE.
 Test case: Iron Man, 25 cards in play. Allies 4: War Machine, Hawkeye, Vision, Mockingbird. Upgrades 14: Arc Reactor, Mark V Armor, Mark V Helmet, 2 Powered Gauntlets, 2 Rocket Boots, Endurance, 3 Tenacity, Enhanced Physique, Down Time, Deft Focus. Supports 7: Pepper Potts, Stark Tower, The Triskelion, Avengers Tower, Avengers Mansion, Helicarrier, Quincarrier. Also test it against 4 minions and 3 side schemes, and the 13-card case from issue 119.
 
-- The hero, villain, schemes, minions and hand keep their size and place, however full the play area is.
-- Order in which things give way: (1) one row of full-size cards while they fit; (2) copies of the same card stack; (3) two rows, Allies and Supports above, Upgrades below; (4) the row scrolls sideways. Cards never go under 120 px tall for Playmat's full cards, or about 90 px for Face-off's picture tiles.
+**Changed on 2026-12-27, at the owner's ask:** every group now fans out in place on every size, and only its heading opens the sheet. On phones a group
+of more than 6 opens the sheet. [crowded-areas.md](crowded-areas.md) has the rules and wins over the list below where they differ, which is
+marked. Play it: `prototypes/fan.html`.
+
+- The hero, villain, schemes, minions and hand keep their size and place, however full the play area is. (Changed: while a group is fanned out, the others shrink to make room. Threat, the villain's health and engaged minions stay in sight.)
+- Order in which things give way: (1) one row of full-size cards while they fit; (2) copies of the same card stack; (3) two rows, Allies and Supports above, Upgrades below; (4) the row scrolls sideways (changed: it becomes a stack you can thumb through). Cards never go under 120 px tall for Playmat's full cards, or about 90 px for Face-off's picture tiles.
 - Each group has a heading with how many cards and how many are ready. Count cards, not stacks. Pressing it opens every card you have in play, large, scrolling up and down, with a Ready only switch.
-- A scrolling row says at each end how many cards are out of sight and how many of those are ready. That label is a button that scrolls one page. Keyboard and controller focus scrolls the row by itself.
+- (Changed: rows stack instead of scrolling. This is only for a fan that is too wide.) A scrolling row says at each end how many cards are out of sight and how many of those are ready. That label is a button that scrolls one page. Keyboard and controller focus scrolls the row by itself.
 - A stack with some copies used says "1 ready". Pressing the stack uses a ready copy. Every copy is listed separately on the sheet.
 - The sheet covers only your own half: the villain, schemes and minions stay in view on Playmat, and both big portraits and health bars on Face-off. On Face-off phones it covers the minions while open. Choosing a card that needs a target closes the sheet first.
 - When the game makes you choose one of your cards (Caught Off Guard) and any choice is out of sight, the sheet opens by itself with only the allowed cards. "See the table" puts it away and leaves a Choose button.
 - Before a card out of sight is used or changed by the game, scroll its row to it, so animations never start from an empty spot (not drawn, but needed).
-- Phones and upright tablets (steps 5 and 7): allies stay out as tiles (2 by 2 on Face-off). Upgrades and Supports are one tile each, showing a small picture of every card, dark once exhausted, plus the counts. A gold edge means something inside can be used now. Pressing opens the sheet: 3 cards across on phones, 6 on tablets.
+- Phones and upright tablets (steps 5 and 7): allies stay out as tiles (2 by 2 on Face-off). Upgrades and Supports are one tile each, showing a small picture of every card, dark once exhausted, plus the counts. A gold edge means something inside can be used now. Pressing opens the sheet: 3 cards across on phones, 6 on tablets. (Changed: they are stacks like every other group, and pressing the front card fans them out, or opens the sheet above 6 cards on phones.)
 
 ## Sounds
 
@@ -122,12 +126,12 @@ The owner: couch mode must stay intact and scale on the new layouts. Pictures: [
 Couch mode (Settings > Display, 125% to 300%) lays the game out in a smaller space and scales that up, so everything gets bigger. The space is never
 narrower than 768 or shorter than 500, which keeps it off the phone layout. On a 1920 x 1080 TV:
 
-| Couch mode     | The layout gets  | What to draw                                                                                                      |
-| -------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------- |
-| 125%           | 1536 x 864       | The desktop drawing                                                                                               |
-| 150%           | 1280 x 720       | The desktop drawing, with full cards. The villain phase stays a side panel                                        |
-| 175%           | 1097 x 617       | The tablet sideways drawing                                                                                       |
-| 200%           | 960 x 540        | The short table, below                                                                                            |
+| Couch mode | The layout gets | What to draw                                                               |
+| ---------- | --------------- | -------------------------------------------------------------------------- |
+| 125%       | 1536 x 864      | The desktop drawing                                                        |
+| 150%       | 1280 x 720      | The desktop drawing, with full cards. The villain phase stays a side panel |
+| 175%       | 1097 x 617      | The tablet sideways drawing                                                |
+| 200%       | 960 x 540       | The short table, below                                                     |
 
 The setting doesn't offer 250% and 300% on that screen, because they would go below the limit (`couchFactorFits`). A saved choice that is too big for the window is lowered
 to it, so the smallest table is about 889 x 500. On a TV that reports 3840 x 2160, 300% is 1280 x 720.
