@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>In the game: opening a join link</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="./vendor/fonts.css">
+<style>
+body{margin:0}
+a{color:#1f57a3}a:hover{color:#14110e}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0!important}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #1f5fa8;outline-offset:2px}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #14110e; color: #14110e; font-family: 'Public Sans', sans-serif; font-size: 15px; line-height: 1.45; display: flex; align-items: center; justify-content: center; padding: 24px 16px; box-sizing: border-box"><main style="width: 100%; max-width: 440px; box-sizing: border-box; background: #f4efe3; padding: 32px; display: flex; flex-direction: column; gap: 20px"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5c5347">Join link</div><div><h1 style="margin: 0; font-family: Bangers, sans-serif; font-weight: 400; letter-spacing: 1.5px; font-size: 36px; line-height: 1.1">Join on Friday Game Night?</h1><p style="margin: 8px 0 0">This room is on a server someone runs themselves, not the official one.</p></div><dl style="margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 16px; font-size: 14px"><dt style="color: #5c5347">Server</dt><dd style="margin: 0; text-align: right; font-weight: 700">Friday Game Night</dd><dt style="color: #5c5347">Address</dt><dd style="margin: 0; text-align: right; font-weight: 700"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px">rooms.example.com</span></dd><dt style="color: #5c5347">Room</dt><dd style="margin: 0; text-align: right; font-weight: 700"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px">KX7M4P</span></dd></dl><div style="display: flex; flex-direction: column; gap: 8px"><a href="PlayerJoin.dc.html" style="background: #c8102e; color: #f4efe3; border: 2px solid #c8102e; box-sizing: border-box; min-height: 44px; padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; width: 100%">Join</a><button type="button"  style="background: #f4efe3; color: #14110e; border: 2px solid #14110e; min-height: 44px; padding: 0 16px; font-family: inherit; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; width: 100%">Not now</button></div><p style="margin: 0; font-size: 14px; color: #5c5347">The server's owner can see your name, device, IP address and chat. Your own room server setting stays as it is.</p></main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":720,"height":760}}'>
+class Component extends DCLogic {
+
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

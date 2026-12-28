@@ -3,3 +3,4 @@
 table-layouts/animations/data/** linguist-generated -diff
 table-layouts/prototypes/** linguist-generated -diff
 game-screens/canvases/** linguist-generated -diff
+room-server/canvases/** linguist-generated -diff

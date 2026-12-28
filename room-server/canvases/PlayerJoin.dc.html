@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>In the game: joining</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="./vendor/fonts.css">
+<style>
+body{margin:0}
+a{color:#1f57a3}a:hover{color:#14110e}
+.t{border-collapse:separate;border-spacing:0;overflow:clip}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0!important}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #1f5fa8;outline-offset:2px}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #14110e; color: #14110e; font-family: 'Public Sans', sans-serif; font-size: 15px; line-height: 1.45; display: flex; align-items: center; justify-content: center; padding: 24px 16px; box-sizing: border-box"><main style="width: 100%; max-width: 440px; box-sizing: border-box; background: #f4efe3; padding: 32px; display: flex; flex-direction: column; gap: 20px"><div style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #5c5347">Friday night, KX7M4P</div><div><h1 style="margin: 0; font-family: Bangers, sans-serif; font-weight: 400; letter-spacing: 1.5px; font-size: 36px; line-height: 1.1">This server checks who joins</h1><p style="margin: 8px 0 0">Friday Game Night lets you in with an account or a recovery code.</p></div><div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="jn" style="font-size: 14px; font-weight: 700">Your name</label><input id="jn" type="text" value="Sam"  style="box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 12px; border: 2px solid #14110e; border-radius: 0; background: #ffffff; color: #14110e; font-size: 16px; font-family: inherit"><div style="font-size: 13px; line-height: 1.45; color: #5c5347">Everyone in the room sees this.</div></div><div style="display: flex; flex-direction: column; gap: 8px"><button type="button"  style="background: #c8102e; color: #f4efe3; border: 2px solid #c8102e; min-height: 44px; padding: 0 16px; font-family: inherit; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; width: 100%">Sign in to an account</button><button type="button"  style="background: #f4efe3; color: #14110e; border: 2px solid #14110e; min-height: 44px; padding: 0 16px; font-family: inherit; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; width: 100%">Use a recovery code</button><button type="button"  style="background: #f4efe3; color: #14110e; border: 2px solid #14110e; min-height: 44px; padding: 0 16px; font-family: inherit; font-size: 12px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; width: 100%">Back</button></div><p style="margin: 0; font-size: 14px; color: #5c5347">The server's owner sees your name, device and IP address. They never see your email, password or recovery code.</p></main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":720,"height":760}}'>
+class Component extends DCLogic {
+
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
