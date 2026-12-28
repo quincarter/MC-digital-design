@@ -1,0 +1,126 @@
+<!doctype html>
+<!-- Crowded groups that fan out in place, on every size of both layouts. Open it straight from disk, no server needed:
+       fan.html?layout=Playmat&size=tablet&game=wide   layout Playmat or Faceoff
+                                                       size desktop, tablet (sideways), tablet-tall (upright), phone or se
+                                                       game wide (Project Wideawake) or zola (a late Zola game)
+       &do=s1                                          presses this control (its data-do value); repeat it for several presses
+                                                       without a size, the one nearest to your screen
+       &bare                                           hides the switch at the top
+     window.t is the running table. -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Fanning out in place</title>
+    <meta
+      name="claude:search"
+      content="A playable drawing of a card game table whose crowded groups fan out where they lie. Pick the game, the layout (Playmat or Face-off) and the screen size, then swipe a stack or press it to spread it out."
+    />
+    <link rel="stylesheet" href="fonts/fonts.css" />
+    <style>
+      body {
+        margin: 0;
+        background: #15110e;
+      }
+      #bar {
+        display: flex;
+        gap: 6px;
+        padding: 6px;
+        background: #f4efe3;
+        font:
+          800 13px "Public Sans",
+          sans-serif;
+      }
+      #bar[hidden] {
+        display: none;
+      }
+      #bar select {
+        flex: 1 1 100px;
+        min-width: 0;
+        max-width: 240px;
+        min-height: 44px;
+        font: inherit;
+        font-size: 16px;
+        padding: 0 8px;
+        border: 2px solid #14110e;
+        border-radius: 0;
+        background: #fff;
+        color: #14110e;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="bar"></div>
+    <div id="root"></div>
+    <script src="fan.js"></script>
+    <script>
+      const query = new URLSearchParams(location.search || location.hash.slice(1));
+      // width, height and zoom: a tablet held upright is the phone table drawn 1.35 times as large
+      const SIZES = {
+        desktop: [1440, 900, 1],
+        tablet: [1180, 820, 1],
+        "tablet-tall": [607.4, 874, 1.35],
+        phone: [412, 924, 1],
+        se: [375, 667, 1],
+      };
+      // the size nearest to the screen this opens on
+      const mine = () => {
+        const w = innerWidth,
+          h = innerHeight;
+        if (w < 600) return w < 390 ? "se" : "phone";
+        if (w < h) return "tablet-tall";
+        return w < 1300 ? "tablet" : "desktop";
+      };
+      const now = {
+        layout: query.get("layout") || "Playmat",
+        size: query.get("size") || mine(),
+        game: query.get("game") || "zola",
+      };
+      const names = {
+        game: { zola: "Zola, late game", wide: "Project Wideawake" },
+        layout: { Playmat: "Playmat", Faceoff: "Face-off" },
+        size: {
+          phone: "Phone",
+          se: "iPhone SE",
+          "tablet-tall": "Tablet upright",
+          tablet: "Tablet sideways",
+          desktop: "Desktop",
+        },
+      };
+      const bar = document.getElementById("bar");
+      const place = document.getElementById("root");
+      const bare = query.has("bare");
+      bar.hidden = bare;
+      const labels = { game: "Game", layout: "Layout", size: "Size" };
+      bar.innerHTML = Object.keys(names)
+        .map(
+          (key) =>
+            `<select id="pick-${key}" aria-label="${labels[key]}">${Object.keys(names[key])
+              .map((value) => `<option value="${value}">${names[key][value]}</option>`)
+              .join("")}</select>`,
+        )
+        .join("");
+      for (const key in names) document.getElementById(`pick-${key}`).value = now[key];
+      function show() {
+        const [W, H, zoom] = SIZES[now.size];
+        // fits the width of the window, and its height too when that takes little off
+        const wide = document.documentElement.clientWidth / W;
+        const high = (innerHeight - bar.offsetHeight) / H;
+        const fit = bare ? zoom : Math.min(zoom, wide, high > 0.8 * Math.min(zoom, wide) ? high : wide);
+        const root = document.createElement("div");
+        root.style.cssText = `position:relative;width:${W}px;height:${H}px;overflow:hidden;background:#15110e;font-family:'Public Sans',Arial,sans-serif;color:#fff;zoom:${fit};margin:0 auto`;
+        place.replaceChildren(root);
+        window.t = mountFan(root, `${now.layout}:${now.game}`, W, H);
+      }
+      bar.addEventListener("change", (event) => {
+        now[event.target.id.slice(5)] = event.target.value;
+        event.target.blur();
+        show();
+      });
+      // the arrow keys belong to the list while one is in focus
+      bar.addEventListener("keydown", (event) => event.stopPropagation());
+      show();
+      for (const id of query.getAll("do")) t.tap(id);
+    </script>
+  </body>
+</html>
