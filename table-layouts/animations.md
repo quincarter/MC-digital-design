@@ -1,6 +1,6 @@
 # Every animation, one by one
 
-67 animations. You don't need to watch anything to follow them: each one has a description, a strip of still frames in order with the
+70 animations. You don't need to watch anything to follow them: each one has a description, a strip of still frames in order with the
 time on each frame, and a table of what moves when. Times are milliseconds from the press.
 
 **The code wins.** Where the game and these drawings differ, the game is right. Lengths were tuned in the drawings, and the
@@ -41,7 +41,7 @@ Rules for all of them:
 - **Special cards:** [Deadpool: Tic-Tac-Toe opens](#tic-tac-toe), [Deadpool: Rock, Paper, Scissors](#rock-paper-scissors), [An ally is captured](#captured), [An Infinity Stone enters play](#infinity-stone), [A team-up lands](#team-up), [The Milano shoots Nebula's ship](#milano), [Another villain becomes active](#active-villain)
 - **One for each campaign box:** [A new place replaces the old one](#place), [Ebony Maw's spells count down](#spell), [Odin is freed](#odin), [Venom Goblin's glider flies on](#glider), [The Bell Tower rings](#bell), [Hope uses Team Assembled](#team-assembled), [An ally goes on a mission](#mission), [A lock comes off a cell](#lock), [A cell opens](#cell-opens), [From the street to the rooftop](#rooftop), [The city turns on Kingpin](#public-support), [Mojo's wheel spins](#wheel), [Enchantress enthralls you](#charm)
 - **Playing online and replays:** [The turn passes to a teammate](#turn-passes), [A question from a teammate](#request), [Chat opens](#chat-opens), [A replay goes one step](#replay-step)
-- **A very full table, and small helpers:** [See every card in a group](#sheet-opens), [An upgrade is used from a stack](#upgrade-used), [A chosen card is discarded](#row-choice-discarded), [A teammate's table opens](#teammate-opens), [Sort your hand](#sort-hand), [Open the last villain phase](#last-villain-phase), [Why a card can't be played](#hand-note)
+- **A very full table, and small helpers:** [Thumb through a closed stack](#stack-thumb), [A stack fans out in place](#stack-fan), [A minion's attachments fan out](#attachments-fan), [See every card in a group](#sheet-opens), [An upgrade is used from a stack](#upgrade-used), [A chosen card is discarded](#row-choice-discarded), [A teammate's table opens](#teammate-opens), [Sort your hand](#sort-hand), [Open the last villain phase](#last-villain-phase), [Why a card can't be played](#hand-note)
 
 ## The table and its layout
 
@@ -1325,9 +1325,107 @@ The step's usual burst plays on its target and the log line changes.
 
 ## A very full table, and small helpers
 
+<a id="stack-thumb"></a>
+
+### Thumb through a closed stack
+
+> [!WARNING]
+> **The new look was turned down by the owner on December 27, 2026. Only the tablet strip here is turned down: the swipe itself is right, on the phone strip.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
+Swipe sideways on a closed stack and its cards come to the front one after another, under the finger, without fanning the stack out. The
+stack keeps its width: only the wide front place moves along, and the other cards stay as strips. Letting go keeps the card you stopped on
+in front. The owner singled this one out as good, so keep it on every size and in both layouts.
+
+- **Distance:** a new card every 35 px of sideways movement. Swiping left brings the next card, swiping right the one before. One long swipe
+  goes through several, and turning back halfway works. The distance is the same on every screen size.
+- **At the ends:** it stops on the first or last card. It doesn't wrap around, and nothing bounces. Turning back responds after 35 px, however
+  far the finger went past the end.
+- **Length:** 380 ms per card, easing `cubic-bezier(.3,.85,.3,1)`. The next card doesn't wait for the last one to settle: a quick swipe sends
+  every card on from where it is. There is no glide after letting go.
+- **Not a press:** once the finger has moved 9 px, letting go doesn't fan the stack out or open a card. Up and down still scrolls the page.
+- **Sounds:** none in the drawing. If one is wanted, a very soft tick per card, and never `stack-fan`.
+- **Mouse:** press and drag does the same. Pressing a strip brings that card straight to the front.
+- **Keyboard and controller:** the arrows (or the stick) thumb through it too: each step brings that card forward, with no Select. Past the last
+  card the ring goes on to the next group. Select fans the stack out.
+- **Reduced motion:** the card in front changes at once.
+- **Strips:** [Phone](animations/stack-thumb-phone.webp), [Playmat, tablet](animations/stack-thumb-playmat-tablet.webp)
+- **Play it:** [Pixel](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html) (swipe on the upgrades, supports, environments or the villain's attachments), or every size of both layouts in [fan.html](prototypes/fan.html)
+
+![Thumb through a closed stack](animations/stack-thumb-phone.webp)
+
+| Starts | Lasts | What                         | How                             | Easing                      |
+| ------ | ----- | ---------------------------- | ------------------------------- | --------------------------- |
+| 0      | 380   | the card coming to the front | moves and widens from its strip | `cubic-bezier(.3,.85,.3,1)` |
+| 0      | 380   | the card that was in front   | narrows to a strip              | `cubic-bezier(.3,.85,.3,1)` |
+| 0      | 250   | their names and numbers      | fade                            | `cubic-bezier(.3,.85,.3,1)` |
+
+<a id="stack-fan"></a>
+
+### A stack fans out in place
+
+> [!WARNING]
+> **Turned down by the owner on December 27, 2026. Don't build this version.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
+Press the front card of a stack and its cards spread out into full, readable cards where they lie, while every other group shrinks to
+make room. Nothing is covered. Folding back is the same in reverse, and opening another stack folds the first as the second opens. It works for
+every group, on every size of both layouts. On phones a group of more than 6 opens the sheet instead. All the rules:
+[crowded-areas.md](crowded-areas.md).
+
+- **Length:** 380 ms, every card and row at once, no stagger
+- **Sounds:** `stack-fan` at 0 (the drawing itself has none)
+- **Reduced motion:** the fan is there at once
+- **Strips:** Playmat [desktop](animations/stack-fan-playmat-desktop.webp), [tablet](animations/stack-fan-playmat-tablet.webp), [tablet upright](animations/stack-fan-playmat-tablet-upright.webp), [phone](animations/stack-fan-phone.webp). Face-off [tablet](animations/stack-fan-face-off-tablet.webp), [phone](animations/stack-fan-face-off-phone.webp)
+- **Play it:** [fan.html](prototypes/fan.html), every size of both layouts (press the front card of any stack)
+- **Video:** Playmat [desktop](videos/fan-playmat-desktop.mp4), [tablet](videos/fan-playmat-tablet.mp4), [tablet upright](videos/fan-playmat-tablet-upright.mp4). Face-off [tablet](videos/fan-face-off-tablet.mp4), [phone](videos/fan-face-off-phone.mp4)
+
+![A stack fans out in place on a tablet](animations/stack-fan-playmat-tablet.webp)
+
+![A stack fans out in place on a Face-off phone](animations/stack-fan-face-off-phone.webp)
+
+| Starts | Lasts | What                                        | How                                     | Easing                      |
+| ------ | ----- | ------------------------------------------- | --------------------------------------- | --------------------------- |
+| 0      | 380   | the cards of the stack                      | move, grow and tilt up to a few degrees | `cubic-bezier(.3,.85,.3,1)` |
+| 0      | 380   | every other row, both mats and the headings | move and shrink                         | `cubic-bezier(.3,.85,.3,1)` |
+| 0      | 250   | the shading and names on the tiles          | fade                                    | `cubic-bezier(.3,.85,.3,1)` |
+
+<a id="attachments-fan"></a>
+
+### A minion's attachments fan out
+
+> [!WARNING]
+> **Turned down by the owner on December 27, 2026. Don't build this version.** Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
+
+Press the amber "+2" on a minion. It steps out in full, its attachments come out from under it to lie beside it, and the other minions move
+together, still showing their health. "Close" folds it back: the attachments slide under their minion again, never to the discard pile.
+
+- **Length:** 380 ms, all at once
+- **Sounds:** `stack-fan` at 0 (the drawing itself has none)
+- **Reduced motion:** the fan is there at once
+- **Strips:** [Playmat, tablet](animations/attachments-fan-playmat-tablet.webp), [Face-off, phone](animations/attachments-fan-face-off-phone.webp)
+- **Play it:** [fan.html](prototypes/fan.html), the late Zola game (press "+2" on Zola's Mutate)
+
+![A minion's attachments fan out](animations/attachments-fan-playmat-tablet.webp)
+
+| Starts | Lasts | What                         | How                                                 | Easing                      |
+| ------ | ----- | ---------------------------- | --------------------------------------------------- | --------------------------- |
+| 0      | 380   | the attachments              | slide out from under the minion, behind it at first | `cubic-bezier(.3,.85,.3,1)` |
+| 0      | 380   | the minion                   | moves and grows to a full card                      | `cubic-bezier(.3,.85,.3,1)` |
+| 0      | 380   | the other minions and groups | move together and shrink                            | `cubic-bezier(.3,.85,.3,1)` |
+
 <a id="sheet-opens"></a>
 
 ### See every card in a group
+
+> [!WARNING]
+> **No longer opens from a stack or a heading (the owner, December 27, 2026).** Only for a forced choice that is out of sight. Follow the original "Mix"
+> ([phone](prototypes/static/Mix-pile-pixel.html), [iPhone SE](prototypes/static/Mix-pile-se.html)). What to follow, what had changed and what is left
+> to draw: [REDRAW-CROWDED-GROUPS.md](REDRAW-CROWDED-GROUPS.md).
 
 A sheet with every upgrade, large, slides up from the bottom over your own side only.
 
