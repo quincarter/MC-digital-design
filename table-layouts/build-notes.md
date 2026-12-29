@@ -28,6 +28,7 @@ The decisions behind the drawings, collected for the people building them. Decem
 
 - Table setup (mats, decks, mulligan) is its own animated scene. The first player token is the game's existing three exclamation points token.
 - Form changes are animated for every hero with several forms (Ant-Man, Spectrum, Vision).
+- "Which form?" (Ant-Man, Wasp, Angel) shows each form in the yellow box in one of three looks, picked under Forms in Table view: art panels (the default, a giant form larger than a tiny one), the cards themselves, or buttons with a portrait. All three asked for by the owner, 2026-12-29. Pictures: `screens/form/which-form-looks-desktop.png` and `which-form-looks-phone.png`. The question lies over the end of the play area while it is open.
 - Extra decks (Elektra, Strange, Storm, Hercules, Daredevil) sit beside the hero. Deadpool's Tic-Tac-Toe and Rock Paper Scissors keep today's scenes.
 - Hand notes ("Not an action", "Wrong form") carry over, with an off switch.
 - Campaign pieces fall into ten kinds, each with one place in both layouts: parity list, "What each campaign adds". One example of each kind is drawn.
